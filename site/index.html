@@ -298,23 +298,45 @@ footer.site .flinks a{color:inherit;font-size:13px}
 a.hj-banner{text-decoration:none}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ロボタクシー実践ラボ","url":"https://robotaxi-lab.com/","inLanguage":"ja","description":"地域のタクシー会社と自治体が、ロボタクシー（自動運転タクシー）の導入を考えるための情報メディア。自動運転車・運行管理・配車アプリ・フリート管理・許認可・投資と収支の6つの分類で、国内外の動きと実践の知見を整理しています。","publisher":{"@type":"Organization","name":"アイベリー株式会社","url":"https://aiberry.co.jp/"}}</script>
+<style id="gnav-css">
+.gnav{display:flex;align-items:center;gap:2px;flex:1 1 auto;justify-content:flex-end}
+.gnav>a,.gnav summary{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 9px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;cursor:pointer;border-radius:6px;list-style:none;white-space:nowrap;line-height:1.4}
+.gnav summary::-webkit-details-marker{display:none}
+.gnav summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.gnav details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.gnav>a:hover,.gnav summary:hover{background:var(--tint)}
+.gnav>a:focus-visible,.gnav summary:focus-visible,.gnav .gp a:focus-visible,.gnav-toggle:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.gnav>a[aria-current="true"],.gnav details.cur>summary{color:var(--brand-text);box-shadow:inset 0 -3px 0 var(--brand);border-radius:6px 6px 0 0}
+.gnav details{position:relative}
+.gnav .gp{position:absolute;top:calc(100% + 8px);right:0;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(31,58,95,.12);padding:10px;display:grid;grid-template-columns:repeat(2,minmax(190px,1fr));gap:2px 12px}
+.gnav .gp a{display:block;padding:9px 10px;border-radius:6px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.5}
+.gnav .gp a:hover,.gnav .gp a[aria-current="true"]{background:var(--tint);color:var(--brand-text)}
+.gnav .new{font-size:10px;font-weight:700;color:#fff;background:var(--brand);border-radius:4px;padding:1px 5px;line-height:1.4}
+.gnav-toggle{display:none}
+@media(max-width:900px){
+.gnav-toggle{order:2;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;margin-left:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+header.site .hdr-cta{order:3;margin-left:0}
+.gnav{order:4;display:none;flex:1 1 100%;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid var(--line)}
+header.site.gnav-open .gnav{display:flex}
+.gnav>a,.gnav summary{justify-content:space-between;min-height:52px;padding:0 4px;font-size:16px;border-bottom:1px solid var(--line);border-radius:0}
+.gnav>a[aria-current="true"],.gnav details.cur>summary{box-shadow:none;border-radius:0}
+.gnav .gp{position:static;box-shadow:none;border:0;border-bottom:1px solid var(--line);border-radius:0;grid-template-columns:1fr;background:var(--tint);padding:4px 12px}
+}
+</style>
 </head><body>
-<div class="notice">公開準備中のサイトです。実証実験レポートとキーマン・インタビューは仮の原稿です。</div>
 <header class="site">
   <div class="wrap">
     <a class="logo" href="/" aria-label="ロボタクシー実践ラボ トップへ">
       <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#1F3A5F"/><path d="M12 30 L16 6 M24 30 L20 6" stroke="#FFFFFF" stroke-width="2.2" fill="none"/><path d="M14 18 L18 22 L26 12" stroke="#007AFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span><b>ロボタクシー実践ラボ</b><small>ロボタクシーを始める人のための、実践メディア</small></span>
     </a>
-    <nav class="cats" aria-label="カテゴリー">
-      <a class="nl" href="/articles/genzaichi/">業界の現在地</a>
-      <a class="nl" href="/articles/news/">業界ニュース</a>
-      <a class="nl" href="/articles/zukan/">ロボタクシー図鑑</a>
-      <a class="nl" href="/articles/navi/">許認可ナビ</a>
-      <a class="nl" href="/articles/jissho/">実証実験レポート</a>
-      <a class="nl" href="/articles/interview/">キーマン・インタビュー</a>
-      <a class="nl" href="/zakkuri/">ざっくりニュース</a>
-      <a class="nl" href="/hojokin/">あなたが使える補助金</a>
+    <button type="button" class="gnav-toggle" aria-expanded="false" aria-controls="gnav"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>メニュー</span></button>
+    <nav class="gnav" id="gnav" aria-label="グローバルナビ">
+      <a href="/zakkuri/">ざっくりニュース</a>
+      <details><summary>基礎知識</summary><div class="gp"><a href="/articles/k01/">① 自動運転車</a><a href="/articles/k02/">② 運行管理</a><a href="/articles/k03/">③ 配車アプリ</a><a href="/articles/k04/">④ フリート管理</a><a href="/articles/k05/">⑤ 許認可</a><a href="/articles/navi/">許認可ナビ</a><a href="/articles/k06/">⑥ 投資と収支</a><a href="/articles/genzaichi/">業界の現在地</a></div></details>
+      <a href="/articles/zukan/">ロボタクシー図鑑</a>
+      <a href="/hojokin/">補助金<span class="new">NEW</span></a>
+      <details><summary>ラボについて</summary><div class="gp"><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針</a><a href="/contact/">お問い合わせ</a><a href="/join/">無料会員登録</a></div></details>
     </nav>
     <a class="hdr-cta" href="/join/" aria-label="無料会員登録で「ロボタクシーの現在地」PDFを受け取る"><img src="p-01.jpg" alt=""><span>ロボタクシーの現在地<small>2026年10月版 無料PDF</small></span></a>
   </div>
@@ -435,13 +457,7 @@ fetch('https://raw.githubusercontent.com/muaratadai/robotaxi-lab-data/main/zakku
       <div class="sec-hd"><span class="eyebrow">NEWS</span><h3>業界ニュース</h3></div>
       <ul class="newslist"><li><a class="nl" href="/articles/a31/"><time>2026.11.20</time><span class="ntag">④ 安全・事故</span><span>Waymo、高速道路の閉鎖車線と警察官の手信号への対応で2件の自主リコール。手信号は修正済み、閉鎖車線は修正中</span></a></li><li><a class="nl" href="/articles/a24/"><time>2026.11.20</time><span class="ntag">② 運行管理</span><span>香川県坂出市で自動運転バスの実証が11月28日から30日間。琴参バスが運行し、坂出自動車学校が遠隔監視を担う。2028年のレベル4をめざす</span></a></li><li><a class="nl" href="/articles/a22/"><time>2026.11.20</time><span class="ntag">① 自動運転車</span><span>佐賀市交通局、自動運転バスの実証で初めて運賃を取る（大人最大180円）。佐賀駅〜SAGAサンライズパーク約1.8kmを毎日6往復、12月22日まで</span></a></li><li><a class="nl" href="/articles/a23/"><time>2026.11.19</time><span class="ntag">⑥ 投資と収支</span><span>帯広市と米子市、今年度の自動運転バス実証を見送り。帯広は国の補助の条件と積雪が理由、米子は車両を見直す。国の補助は「2027年度までに全区間でレベル4」が条件に</span></a></li><li><a class="nl" href="/articles/a18/"><time>2026.11.19</time><span class="ntag">⑤ 許認可</span><span>国交省、運転席を前提としない自動運転車を「自動運行用自動車」として区分する省令改正案の意見募集を開始。12月27日施行予定</span></a></li><li><a class="nl" href="/articles/a32/"><time>2026.11.18</time><span class="ntag">② 企業動向</span><span>テスラ、6〜7人の団体向けにハンドルなしModel Yを計画。2人乗りのCybercabと使い分け</span></a></li><li><a class="nl" href="/articles/a19/"><time>2026.11.18</time><span class="ntag">⑤ 許認可</span><span>維新がロボタクシーの参入・運賃・台数の規制見直しを提言（政府の方針ではない）。規制改革相は自動運転の議論を本格化へと報道</span></a></li><li><a class="nl" href="/articles/a25/"><time>2026.11.17</time><span class="ntag">⑤ 許認可</span><span>Waymo、全米で高速道路の配車を停止。カリフォルニア州が工事区間への進入とパトカーへの対応を理由に無人走行を禁止</span></a></li><li><a class="nl" href="/articles/a27/"><time>2026.11.16</time><span class="ntag">① 自動運転車</span><span>Pony.aiとトヨタ、中国・広州でbZ4Xの完全無人ロボタクシーの営業を開始。トヨタとWaymoが2027年に日本で走らせる予定の車と同じ車種</span></a></li><li><a class="nl" href="/articles/a30/"><time>2026.11.12</time><span class="ntag">⑤ 許認可</span><span>米首都ワシントンDCのロボタクシー法案、議会の委員会で3対3となり通らず。運転手の団結権や台数の上限を入れた修正案でも合意できず</span></a></li><li><a class="nl" href="/articles/a28/"><time>2026.11.12</time><span class="ntag">① 自動運転車</span><span>May Mobility、VWのID. Buzzで2031年までに自動運転車1万台超を目指す。車は持たず運行会社と組む。名古屋ではNTTと名鉄タクシー系が実証中</span></a></li><li><a class="nl" href="/articles/a21/"><time>2026.11.09</time><span class="ntag">① 自動運転車</span><span>城崎温泉の自動運転バス、一般客を乗せた初日に石垣へ接触し運休。オペレーターの手動操作はなかったと報道、原因は未公表</span></a></li><li><a class="nl" href="/articles/a26/"><time>2026.11.06</time><span class="ntag">① 自動運転車</span><span>Amazon傘下のZoox、2027年初めに米国外で初の試験へ。候補に日本、都市は未定。まずは運転者が乗ってデータ集め</span></a></li><li><a class="nl" href="/articles/a20/"><time>2026.11.06</time><span class="ntag">⑥ 投資と収支</span><span>KDDIがnewmoに出資し、newmoは208億円を調達。堺市で2028年に自動運転タクシーの商用化を目指し、運行の仕組みを全国の事業者へ出すことも検討</span></a></li><li><a class="nl" href="/articles/a29/"><time>2026.11.04</time><span class="ntag">③ 配車アプリ</span><span>Uber、アプリ上の無人車を2027年末に2,000台超へ。日本はタクシー事業者と提携して導入する計画。Waymoは2028年1月に2都市で独占をやめる</span></a></li><li><a class="nl" href="/articles/a17/"><time>2026.11.04</time><span class="ntag">⑤ 許認可</span><span>国交省、ハンドルやペダルのない自動運転車を12月から一つの基準で認める予定。事故1件でもリコール処分、タクシー会社などの使用者に事故報告を求める案も</span></a></li><li><a class="nl" href="/articles/a15/"><time>2026.11.02</time><span class="ntag">② 運行管理</span><span>テスラのロボタクシー、テキサス州フォートワースで乗車サービス開始。運行時間は朝6時〜深夜2時の1日20時間に</span></a></li><li><a class="nl" href="/articles/a12/"><time>2026.10.31</time><span class="ntag">⑥ 投資と収支</span><span>「1マイル1〜2ドル」を円に直すと？ NVIDIAが示したロボタクシー料金の見通しを、福岡県の地方のタクシー運賃と並べて試算</span></a></li><li><a class="nl" href="/articles/a11/"><time>2026.10.31</time><span class="ntag">③ 配車システム</span><span>ロボタクシーはどのアプリで呼ぶのか：Uber・Lyft・inDrive・GOと「技術の会社」の組み方を比べる</span></a></li><li><a class="nl" href="/articles/a10/"><time>2026.10.31</time><span class="ntag">② 運行管理</span><span>無人になっても残る「人の仕事」：遠隔からの助言・乗り降りの手助け・事故やトラブルの対応・車の世話</span></a></li><li><a class="nl" href="/articles/a13/"><time>2026.10.30</time><span class="ntag">① 自動運転車</span><span>トヨタとWaymo、ロボタクシー用のトヨタ「bZ4X」の初期運行を2027年に日本で始めると発表。台数・場所・一般客が乗れる時期は公表されず</span></a></li><li><a class="nl" href="/articles/a16/"><time>2026.10.27</time><span class="ntag">⑤ 許認可</span><span>Waymoが米バージニア州北部の住宅街で道路の地図づくり。州には無人のタクシー営業を認める法律がなく、Waymoは「州全体の枠組み」を求める</span></a></li><li><a class="nl" href="/articles/a14/"><time>2026.10.27</time><span class="ntag">④ フリート管理（車両メンテナンス）</span><span>Waymo、米国の5都市で運行エリアを約250平方マイル（約650km²）広げると発表。宗像市の約5.4個分。都市ごとの面積と追加する台数は公表されていない</span></a></li><li><a class="nl" href="/articles/a09/"><time>2026.10.26</time><span class="ntag">その他</span><span>国内でロボタクシーに取り組む3社（ティアフォー・Turing・newmo）、情報発信の量と進め方を比べる</span></a></li><li><a class="nl" href="/articles/a08/"><time>2026.10.26</time><span class="ntag">② 運行管理</span><span>GO・Waymo・日本交通、2027年中に東京で完全無人のタクシーを目指す。運転席が空いても「人の仕事」は残ると現役ドライバーの筆者が指摘</span></a></li><li><a class="nl" href="/articles/a07/"><time>2026.10.25</time><span class="ntag">④ フリート管理</span><span>テスラ、オースティンのCybercabが「300台超」と発表。州の登録は319台、実際に街で数えられた台数は105〜178台</span></a></li><li><a class="nl" href="/articles/a06/"><time>2026.10.24</time><span class="ntag">⑤ 許認可</span><span>中国、自動運転システムの安全の国家基準を2027年7月1日に施行へ。ロボタクシーにあたる「レベル4」も対象に</span></a></li><li><a class="nl" href="/articles/a04/"><time>2026.10.23</time><span class="ntag">その他（アライアンス）</span><span>Pony.ai、配車アプリのinDrive・半導体のNVIDIAと覚書。カザフスタンの首都アスタナでロボタクシーの試験運用を検討へ</span></a></li><li><a class="nl" href="/articles/a03/"><time>2026.10.22</time><span class="ntag">④ フリート管理</span><span>Waymo、ロボタクシーを2027年末までに約2万台へ増やす計画と報道。東京では2027年の営業開始をめざす</span></a></li><li><a class="nl" href="/articles/a05/"><time>2026.10.21</time><span class="ntag">① 自動運転車</span><span>XPeng、ロボタクシー「YOYO」の招待制の登録を中国で開始。高精度の地図とLiDARを使わず、カメラ中心で走る</span></a></li><li><a class="nl" href="/articles/a02/"><time>2026.10.21</time><span class="ntag">① 自動運転車</span><span>NVIDIAの自動運転の土台「Hyperion」、欧州の自動車メーカー・配車会社で採用広がる。ロボタクシーでは配車大手Boltが2.5万台以上の計画、フアンCEOは「料金は1マイル1〜2ドル程度に」</span></a></li><li><a class="nl" href="/articles/a01/"><time>2026.10.21</time><span class="ntag">① 自動運転車</span><span>テスラ第3四半期決算：ロボタクシーの無人走行が累計約320万kmに。ハンドルのない専用車Cybercabの乗車サービスも始まった</span></a></li><li><a class="nl" href="/articles/news/"><time>2026.10.08</time><span class="ntag">提携</span><span>第一交通産業とNTTモビリティが連携協定。九州から自動運転の導入へ</span></a></li></ul>
     </div>
-    <div class="panel">
-      <div class="sec-hd"><span class="eyebrow">INTERVIEW</span><h3>キーマン・インタビュー</h3></div>
-      <a class="nl iv" href="/articles/interview/">
-        <svg viewBox="0 0 120 120" width="96" height="96" aria-hidden="true"><rect width="120" height="120" rx="60" class="s-tint"/><circle cx="60" cy="48" r="20" fill="#E8B88F"/><path d="M40 44 Q60 18 80 44 Q70 32 60 33 Q48 32 40 44Z" class="s-ink"/><path d="M26 120 Q28 78 60 74 Q92 78 94 120Z" class="s-brand"/></svg>
-        <span><b>「運転手を雇えないなら、運転手のいらない車で地域の足を守るしかない」</b><small>A社 代表取締役（架空の人物・仮の原稿）</small></span>
-      </a>
-    </div>
+    
   </div>
 
   <div class="sec-hd"><span class="eyebrow">PERMIT NAVI</span><h3>許認可ナビ　開業までの6ステップ</h3></div>
@@ -482,4 +498,11 @@ document.querySelectorAll('#newcards .acard').forEach(function(c){c.hidden=!(v==
 });});
 </script>
 <footer class="site"><div class="wrap"><span><b style="color:var(--brand-text)">ロボタクシー実践ラボ</b>　業界全体のための実践の共有　／　特定のメーカー・システムに偏らない編集方針</span><span>運営：アイベリー株式会社（代表 村田 大）／編集長 池田 将</span><nav class="flinks" aria-label="サイト情報"><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a><a href="/join/">無料会員登録</a></nav></div></footer>
+<script id="gnav-js">
+(function(){var h=document.querySelector('header.site'),b=document.querySelector('.gnav-toggle');if(!h||!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('gnav-open');b.setAttribute('aria-expanded',o?'true':'false');b.querySelector('span').textContent=o?'閉じる':'メニュー';});
+var ds=h.querySelectorAll('.gnav details');ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(x){if(x!==d)x.open=false;});});});
+document.addEventListener('click',function(e){if(!h.contains(e.target))ds.forEach(function(x){x.open=false;});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(x){x.open=false;});});})();
+</script>
 </body></html>
