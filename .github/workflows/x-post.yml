@@ -1,0 +1,47 @@
+name: Xへ毎朝投稿
+
+on:
+  schedule:
+    - cron: "50 21 * * *"   # 日本時間の毎朝6:50に起動（GitHubの混雑で数分遅れるため、7:00前後に投稿される）
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "テスト（投稿しない）なら true"
+        default: "true"
+      target_date:
+        description: "投稿する日（例 2026-11-30）。空なら今日"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 5時の更新が遅れた場合に備えて最新を取り直す
+        run: git pull --ff-only origin main || true
+      - run: pip install -q requests-oauthlib
+      - name: 投稿する
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          TARGET_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.target_date || '' }}
+        run: python scripts/x_post.py
+      - name: 投稿の記録を残す
+        run: |
+          if [ -n "$(git status --porcelain x_post_log.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add x_post_log.json
+            git commit -m "X投稿の記録を追加"
+            git pull --rebase origin main && git push
+          fi
