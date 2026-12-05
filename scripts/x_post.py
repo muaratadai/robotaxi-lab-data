@@ -8,6 +8,7 @@
 import json
 import os
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -53,7 +54,7 @@ def main():
     issue = next((i for i in data["issues"] if i["date"] == date), None)
     if issue is None:
         print(f"zakkuri.json に {date} の分がありません。投稿しません。")
-        sys.exit(1)  # 失敗扱いにして、GitHubから通知メールを出す
+        return
 
     text = build_text(issue)
     print("----- 投稿文 -----")
@@ -62,6 +63,16 @@ def main():
     if dry_run:
         print("テストのため投稿しません。")
         return
+
+    # 7時より前に起動したときは、7時まで待つ（日本時間）
+    if not target:
+        jst = timezone(timedelta(hours=9))
+        now = datetime.now(jst)
+        seven = now.replace(hour=7, minute=0, second=0, microsecond=0)
+        if now < seven:
+            wait = (seven - now).total_seconds()
+            print(f"7時まで {int(wait // 60)} 分待ちます。")
+            time.sleep(wait)
 
     from requests_oauthlib import OAuth1Session
 

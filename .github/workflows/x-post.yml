@@ -1,8 +1,10 @@
 name: Xへ毎朝投稿
 
 on:
-  schedule:
-    - cron: "50 21 * * *"   # 日本時間の毎朝6:50に起動（GitHubの混雑で数分遅れるため、7:00前後に投稿される）
+  # 毎朝5時ごろにざっくりニュース（zakkuri.json）が更新されたら起動し、7時まで待って投稿する
+  push:
+    branches: [main]
+    paths: ["zakkuri.json"]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -22,6 +24,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - name: 5時の更新が遅れた場合に備えて最新を取り直す
