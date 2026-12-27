@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-27",
  "items": [
   {
    "id": "mlit-jidounten",
@@ -30,7 +30,7 @@
     "採択後、年度内にレベル4の実装まで進める"
    ],
    "url": "https://www.mlit.go.jp/report/press/jidosha07_hh_000553.html",
-   "checked": "2026-11-17"
+   "checked": "2026-12-27"
   },
   {
    "id": "mlit-kuuhaku",
@@ -73,15 +73,15 @@
    "fields": [
     "配車・DX"
    ],
-   "amount": "公募要領で確認中",
-   "period": "令和8年度は2次公募まで実施",
-   "status": "受付時期を確認中",
+   "amount": "人口10万人未満の自治体は500万円までは定額、超える分は2/3。人口10万人以上は2/3。東京23区・三大都市圏の政令市は1/2。いずれも上限1億円（令和8年度1次公募）",
+   "period": "令和8年度は1次公募（2月13日〜3月6日正午）と2次公募（締切を9月4日に延長）を実施。2次公募の第2次選定は10月7日に発表",
+   "status": "終了（次回の参考）",
    "deadline": "",
    "useKind": "準備に使える",
    "use": "配車・運行データを国の標準仕様でつなぐ。ロボタクシーの配車アプリや運行管理とつながる土台になる",
    "steps": [],
    "url": "https://www.mlit.go.jp/sogoseisaku/transport/sosei_transport_tk_000258.html",
-   "checked": "2026-11-17"
+   "checked": "2026-12-27"
   },
   {
    "id": "mlit-dxgx",
@@ -128,14 +128,14 @@
     "EV・充電"
    ],
    "amount": "標準車両との差額を基準に車種ごとの定額（差額の2/3相当など）。充電設備は車両と一体の場合のみ",
-   "period": "令和7年度補正予算の分を4月24日から公募",
-   "status": "受付時期を確認中",
-   "deadline": "",
+   "period": "令和7年度補正予算の分。タクシー・バス事業者の申請受付は2026年4月24日〜2027年1月29日（事務局：日本自動車輸送技術協会）",
+   "status": "受付中",
+   "deadline": "2027-01-29",
    "useKind": "準備に使える",
    "use": "EVタクシーと充電設備。ロボタクシーの多くは電気自動車なので、充電拠点づくりの先取りになる",
    "steps": [],
-   "url": "https://www.mlit.go.jp/report/press/content/001998102.pdf",
-   "checked": "2026-11-17"
+   "url": "https://www.ataj.or.jp/index_taxibus.html",
+   "checked": "2026-12-27"
   },
   {
    "id": "chusho-shoryoku",
@@ -186,8 +186,8 @@
    "useKind": "直接使える",
    "use": "自治体が自動運転バスなどの実証や、交通のデジタル化に使える",
    "steps": [],
-   "url": "",
-   "checked": "2026-11-17"
+   "url": "https://www.chisou.go.jp/sousei/about/chiikimiraikoufukin/",
+   "checked": "2026-12-27"
   },
   {
    "id": "soumu-l4",
@@ -308,15 +308,15 @@
    "fields": [
     "バリアフリー"
    ],
-   "amount": "認定レベル1・2は1台30万円、準1は20万円まで",
-   "period": "令和8年度の要綱あり（2026年10月1日改正）。受付時期は市のページで確認",
-   "status": "受付時期を確認中",
+   "amount": "認定レベル1・2は1台15万円、準1は10万円まで",
+   "period": "令和8年度は2026年10月7日〜11月6日に受付（終了）。実績報告は2027年3月5日まで",
+   "status": "終了（次回の参考）",
    "deadline": "",
    "useKind": "関連する",
    "use": "UDタクシーの導入。車いすの人も乗れるロボタクシー車両の検討につながる",
    "steps": [],
    "url": "https://www.city.sapporo.jp/sogokotsu/index/ud-taxi.html",
-   "checked": "2026-11-17"
+   "checked": "2026-12-06"
   },
   {
    "id": "sapporo-kinkyu",
@@ -358,15 +358,15 @@
    "fields": [
     "EV・充電"
    ],
-   "amount": "新車は補助率1/2、上限100万円（補助金ポータルの掲載情報）",
+   "amount": "新車は国のCEV補助金の額の1/2、上限100万円。リース車は対象外",
    "period": "受付中（2027年3月31日まで）",
    "status": "受付中",
    "deadline": "2027-03-31",
    "useKind": "準備に使える",
    "use": "電気自動車の導入。町村にもEVの補助金がある例",
    "steps": [],
-   "url": "https://hojyokin-portal.jp/subsidies/84814",
-   "checked": "2026-11-17"
+   "url": "https://www.town.shikaoi.lg.jp/introduce/Zerocarbon/zerocarbon_car_shikaoi/",
+   "checked": "2026-12-27"
   },
   {
    "id": "hakodate-untenshu",
@@ -391,7 +391,7 @@
    "use": "運転手の確保を続けながら、将来のロボタクシーで必要になる遠隔監視・保安要員の候補を育てる土台にできる。",
    "steps": [],
    "url": "https://www.city.hakodate.hokkaido.jp/docs/2024032600067/",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "asahikawa-ud-taxi",
@@ -410,7 +410,7 @@
    ],
    "amount": "UDタクシー車両の購入費。1台あたり上限10万円",
    "period": "2026年4月1日〜11月30日（予算に達したら終了）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-11-30",
    "useKind": "関連する",
    "use": "車いすでも乗れる車両をそろえ、自動運転時代にも求められるバリアフリー対応の運行ノウハウをためられる。",
@@ -441,7 +441,7 @@
    "use": "今はFCV（燃料電池車）のみ受付中。電動車両の運用経験を積み、ロボタクシーの電動車両への移行に備えられる。EVは来年度の公募を待つ。",
    "steps": [],
    "url": "https://www.city.sapporo.jp/kankyo/zidousya_kankyo/jisedai_hojo.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "mlit-lpg-taxi-27",
@@ -459,13 +459,13 @@
    ],
    "amount": "2026年8月1日〜9月30日のLPガスの価格高騰分を支援（1リットルあたりの額は確認中）",
    "period": "申請受付 2026年11月12日〜12月25日16時（事務局：パシフィックコンサルタンツ株式会社内）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "関連する",
    "use": "燃料費の負担を軽くする経営支援で、ロボタクシーとの関係は薄い。浮いた資金を将来の投資に回せる。",
    "steps": [],
    "url": "https://www.mlit.go.jp/report/press/content/002045643.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "mlit-feeder",
@@ -491,7 +491,7 @@
    "use": "乗合タクシーで地域の足を守りながら、将来ロボタクシーに置き換える路線や需要のデータを集められる。",
    "steps": [],
    "url": "https://www.mlit.go.jp/sogoseisaku/transport/sosei_transport_tk_000041.html",
-   "checked": "2026-11-20"
+   "checked": "2026-12-27"
   },
   {
    "id": "aomori-kokyokotsu-jinzai",
@@ -513,13 +513,13 @@
    ],
    "amount": "経費の2分の1以内。上限は交通事業者75万円、団体150万円（採用育成と労働環境改善の合計）。求人広告・研修・第二種免許の取得支援・省人化のための交通DXなどが対象",
    "period": "交付申請：2026年5月1日〜2026年12月15日（延長後）。予算がなくなり次第終了。事業は2027年2月26日まで",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-15",
    "useKind": "関連する",
    "use": "運転手の採用と二種免許の取得を支援でき、ロボタクシー導入までの運行体制を保てます。省人化のための交通DXの導入にも使えます。",
    "steps": [],
    "url": "https://www.pref.aomori.lg.jp/soshiki/kotsu/kotsurenkei/R7jinzaikakuho-hojo.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-13"
   },
   {
    "id": "iwate-ev-taxi",
@@ -545,7 +545,7 @@
    "use": "EVタクシーと充電設備を先に入れ、電動車の運行・充電の運用を経験できます。ロボタクシーの車両もEVが中心のため下地になります。",
    "steps": [],
    "url": "https://www.pref.iwate.jp/kurashikankyou/gx/ontai/1095375.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "iwate-taxi-unko-shien",
@@ -619,7 +619,7 @@
    "use": "車いすでも乗れる車両を増やし、誰もが使える移動サービスの土台を作れます。ロボタクシーでも求められるバリアフリー対応の経験になります。",
    "steps": [],
    "url": "https://www.pref.miyagi.jp/soshiki/jidousha/r8udtaxi.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "miyagi-ryokaku-keiei-kyoka",
@@ -638,13 +638,13 @@
    ],
    "amount": "補助率2分の1または3分の1（公募要領の別表1。メニューごとの率は確認中）。上限額は確認中。予算は3,500万円程度",
    "period": "2026年7月10日9時〜2026年12月25日17時（予算上限に達した月の月末で終了）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "準備に使える",
    "use": "生産性を上げるシステムやキャッシュレス決済機器を入れられます。運行データや決済のデジタル化は、ロボタクシーの配車・料金の仕組みの下地になります。",
    "steps": [],
    "url": "https://www.pref.miyagi.jp/soshiki/soukou/miyagi-transport-support.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "miyagi-ryokaku-nenryo-shienkin",
@@ -690,13 +690,13 @@
    ],
    "amount": "経費の5分の1以内。タクシーは1台上限30万円・1申請3台まで（LPGハイブリッド・電気・燃料電池車。リースも対象）",
    "period": "2026年4月1日〜2026年12月24日（予算1,300万円。7月1日時点の残額見込み345万円）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-24",
    "useKind": "準備に使える",
    "use": "EVなどの次世代タクシーを導入でき、電動車での運行に慣れておけます。ロボタクシーへの車両の切り替えの下地になります。",
    "steps": [],
    "url": "https://www.city.sendai.jp/ondanka/jigyosha/actionprogram/hojokin/jidousya.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "ishinomaki-doro-unso-shienkin",
@@ -747,7 +747,7 @@
    "use": "コミュニティ交通を受託するタクシー会社が、運転手の採用・二種免許取得に使える。地域の足の担い手を確保し、将来の自動運転運行の体制づくりにつなげられる。",
    "steps": [],
    "url": "https://www.pref.akita.lg.jp/pages/archive/94777",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "akita-kotsu-saikochiku",
@@ -798,7 +798,7 @@
    "use": "市町村が乗合タクシーを委託運行する費用を支える。タクシー会社が運行を受託すれば、地域の移動を担う実績づくりにつながる。",
    "steps": [],
    "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000094202_00/R8.2%E8%AD%B0%E4%BC%9A/%E8%A6%B3%E3%82%B9%E3%83%9D%E3%83%BB%E8%AD%B0%E6%A1%88%E3%80%94%E5%A7%94%E5%93%A1%E4%BC%9A%E8%B3%87%E6%96%99%E3%83%BB2%E6%9C%8819%E6%97%A5%E3%80%95%EF%BC%88%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%EF%BC%89_0227%E4%BF%AE%E6%AD%A31%20(1).pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamagata-kotsu-ribensei",
@@ -823,7 +823,7 @@
    "use": "キャッシュレス決済、配車アプリ、クラウド配車、遠隔点呼、日本版ライドシェアの導入に使える。配車と運行管理のデジタル化は、ロボタクシーの運行管理の土台になる。",
    "steps": [],
    "url": "https://www200.pref.yamagata.jp/020057/20250402tiikikoukyoukoutuuriibenseikoujoutouhojokinn.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamagata-ud-taxi",
@@ -847,7 +847,7 @@
    "use": "車いすでも乗れる車両をそろえられる。誰でも乗れる車両の運用経験は、将来の自動運転車両の乗降支援の考え方に生かせる。",
    "steps": [],
    "url": "https://www200.pref.yamagata.jp/020057/20250402tiikikoukyoukoutuuriibenseikoujoutouhojokinn.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamagata-kotsu-saiyo",
@@ -872,7 +872,7 @@
    "use": "運転手の採用活動の費用に使える。自動運転の導入までの間、運行を支える人を確保できる。",
    "steps": [],
    "url": "https://www.pref.yamagata.jp/020057/20260414_saiyohojo.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamagata-nishu-menkyo",
@@ -897,7 +897,7 @@
    "use": "従業員の二種免許取得費を支援できる。乗務員を確保し、自動運転の保安要員や遠隔監視の候補となる人材を育てられる。",
    "steps": [],
    "url": "https://www500.pref.yamagata.jp/documents/39676/bosyuyoko.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamagata-kanko-niji-kotsu",
@@ -950,7 +950,7 @@
    "use": "従業員の二種免許取得費を支援できる。県の補助と合わせて使える場合がある（他の補助額は差し引き）。",
    "steps": [],
    "url": "https://www.city.tsuruoka.lg.jp/seibi/tiikikoukyoukoutu/nisyumenkyosyutoku.files/080401youkou.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "fukushima-rideshare-shien",
@@ -975,7 +975,7 @@
    "use": "交通空白地でのライドシェア実証に使える。タクシー会社が運行管理を担う形を作れば、将来のロボタクシー運行管理の経験になる。",
    "steps": [],
    "url": "https://www.pref.fukushima.lg.jp/sec/16005d/public-transport04.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "fukushima-kotsu-kasseika",
@@ -999,7 +999,7 @@
    "use": "地域公共交通計画づくりと、その計画に入れた新しい交通の実証運行に使える。計画に自動運転やロボタクシーを位置付ける入口になる。",
    "steps": [],
    "url": "https://www.pref.fukushima.lg.jp/sec/16005d/public-transport04.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "koriyama-kotsu-unko-kyufu",
@@ -1018,7 +1018,7 @@
    ],
    "amount": "タクシー：登録車両1台2万円、路線バス：1台7万円",
    "period": "申請期限：2026年11月30日（郵送は当日消印有効）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-11-30",
    "useKind": "関連する",
    "use": "燃料費などの負担を軽くする経営支援。ロボタクシーとの直接の関係は薄い。",
@@ -1049,7 +1049,7 @@
    "use": "従業員の二種免許取得を支援できる。運転手を確保し、自動運転導入までの運行体制を保てる。",
    "steps": [],
    "url": "https://www.city.koriyama.lg.jp/soshiki/125/53876.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "iwaki-kotsu-ninaite",
@@ -1074,7 +1074,7 @@
    "use": "二種免許の取得と経験者の採用に使える。乗務員を確保し、新しい運行への移行期間を支えられる。",
    "steps": [],
    "url": "https://www.city.iwaki.lg.jp/www/contents/1712025423341/index.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "aizuwakamatsu-nishu-menkyo",
@@ -1098,7 +1098,7 @@
    "use": "観光地・会津でタクシー乗務員を確保できる。観光の移動需要を支えながら、将来の自動運転導入に備えられる。",
    "steps": [],
    "url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2026060100021/",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "namie-yakan-kotsu",
@@ -1124,7 +1124,7 @@
    "use": "夜間の移動サービスを続ける費用を支える。自動運転の実証が行われている浪江町で、地域の移動を担う実績を作れる。",
    "steps": [],
    "url": "https://www.town.namie.fukushima.jp/soshiki/7/42272.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "namie-jisedai-jidosha",
@@ -1149,7 +1149,7 @@
    "use": "EV・FCVの導入費を一部補える。電動車の運用に慣れておくことは、電動のロボタクシー車両の導入準備になる。",
    "steps": [],
    "url": "https://www.town.namie.fukushima.jp/site/zcn-hydrogen/30242.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "ibaraki-taxi-dxgx",
@@ -1223,13 +1223,13 @@
    ],
    "amount": "タクシーは1台あたり5万円（福祉輸送の車両は1台3万円）",
    "period": "2026年10月1日〜2026年12月25日",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "関連する",
    "use": "燃料高騰の負担を軽くする支援金。ロボタクシーとの直接の関係は薄いが、車両台数に応じて受け取れる。",
    "steps": [],
    "url": "https://www.city.hitachinaka.lg.jp/kurashi/kotsu/1001712/1017240.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "ryugasaki-kotsu-bukkadaka-shien",
@@ -1255,7 +1255,7 @@
    "use": "物価高騰の負担を軽くする支援金。ロボタクシーとの直接の関係は薄い。",
    "steps": [],
    "url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/R8-bukkadaka/koutsu-shien.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "tochigi-taxi-unko-kinkyu-shienkin",
@@ -1274,7 +1274,7 @@
    ],
    "amount": "タクシー1台あたり2.3万円（1事業者1回限り。福祉輸送限定の車両とデマンドタクシー専用の車両は対象外）",
    "period": "提出期限は2026年11月27日",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-11-27",
    "useKind": "関連する",
    "use": "燃料価格高騰の影響への支援金。ロボタクシーとの直接の関係は薄い。",
@@ -1324,14 +1324,14 @@
     "EV・充電"
    ],
    "amount": "EV・FCVは1台20万円、PHVは1台10万円（定額）。県の災害時協力車への登録が必要",
-   "period": "2026年4月27日〜2027年3月31日（先着順。予算に達したら終了。10月7日時点で約50％が交付決定）",
-   "status": "受付中",
-   "deadline": "2027-03-31",
+   "period": "2026年4月27日〜2027年3月31日の予定だったが、申請が予算額に達したため2026年12月15日（当日消印有効）で受付終了。予算を超えた分は抽選で交付決定候補者を選ぶ",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-15",
    "useKind": "準備に使える",
    "use": "EVタクシーの導入費に国の補助と上乗せで使え、電動車の運用経験を積める。",
    "steps": [],
    "url": "https://www.pref.tochigi.lg.jp/d02/eco/kankyou/sesaku/saigaijidengen_ev-phv.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "tochigi-ev-jyuden-infra",
@@ -1357,7 +1357,7 @@
    "use": "空白地域や道の駅に急速充電器を置き、EVタクシーや将来の自動運転車の充電拠点にできる。",
    "steps": [],
    "url": "https://www.pref.tochigi.lg.jp/d02/eco/kankyou/ondanka/jyudeninfra.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "utsunomiya-kokyokotsu-datsutanso",
@@ -1383,7 +1383,7 @@
    "use": "EVタクシーと充電器をまとめて入れ、電動車の運行と充電の運用を先に作っておける。",
    "steps": [],
    "url": "https://www.city.utsunomiya.lg.jp/kurashi/kotsu/1040690/1033317/1033319.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "utsunomiya-kosodate-taxi",
@@ -1408,7 +1408,7 @@
    "use": "子どもの送迎に対応できる乗務員と車内設備を整え、地域の移動サービスの幅を広げられる。",
    "steps": [],
    "url": "https://www.city.utsunomiya.lg.jp/kosodate/kosodate/shien/1032504/1032326.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "nikko-chiiki-kokyokotsu-shienkin",
@@ -1433,7 +1433,7 @@
    "use": "観光地の交通事業者の経営を支える支援金。ロボタクシーとの直接の関係は薄い。",
    "steps": [],
    "url": "https://www.city.nikko.lg.jp/material/files/group/33/R8-youkou.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "nasushiobara-jigyosha-ev",
@@ -1458,7 +1458,7 @@
    "use": "観光地でEVタクシーと充電設備を少しずつ入れ、電動車の運用に慣れておける。",
    "steps": [],
    "url": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/cn/jigyosya/3/19347.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "gunma-kotsu-unyu-dx",
@@ -1536,7 +1536,7 @@
    "use": "車いすで乗れる車両を増やし、誰でも乗れる移動サービスの経験を積める。",
    "steps": [],
    "url": "https://www.pref.gunma.jp/site/hojokin/7369.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "gunma-mirai-kyoso-trial",
@@ -1637,7 +1637,7 @@
    "use": "県の補助と合わせて車いす対応車両を増やし、誰でも乗れる移動サービスの経験を積める。",
    "steps": [],
    "url": "https://www.city.maebashi.gunma.jp/material/files/group/12/R8hojokinlist0602.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "tokyo-next-gen-taxi",
@@ -1662,7 +1662,7 @@
    "use": "EVタクシーをそろえて、充電と電動車の運行に慣れておける。ロボタクシーもEVが中心なので、その下地になる。",
    "steps": [],
    "url": "https://www.tokyo-co2down.jp/subsidy/taxi/",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "tokyo-fc-taxi",
@@ -1678,15 +1678,15 @@
    "fields": [
     "EV・充電"
    ],
-   "amount": "車両導入の基本補助370万円。FC商用車を5年で一定台数増やす計画、または自社営業所への水素ステーション整備・誘致で240万円上乗せ。水素燃料費とLPガス等との差額も支援（金額は確認中）",
-   "period": "令和8年度も実施。受付期間は確認中（都は詳細をクール・ネット東京で案内するとしている）",
-   "status": "受付時期を確認中",
-   "deadline": "",
+   "amount": "導入費：車両費から国補助等と基準額240万円を引いた額で上限370万円。FC商用車を5年で一定台数増やす計画、または自社営業所への水素ステーション整備・誘致で240万円上乗せ（都の発表）。燃料費：水素燃料代とLPガス相当額との差額など、年130万円まで",
+   "period": "導入費は令和9年3月31日17時まで（オンライン・郵送）。燃料費は各四半期末から3か月以内（4〜6月分は12月31日、7〜9月分は令和9年1月31日まで）",
+   "status": "受付中",
+   "deadline": "2027-03-31",
    "useKind": "準備に使える",
    "use": "水素で走る電動タクシーを入れ、ゼロエミッション車の運行経験を積める。",
    "steps": [],
-   "url": "https://www.metro.tokyo.lg.jp/ja/information/press/2026/03/2026033136",
-   "checked": "2026-11-19"
+   "url": "https://www.tokyo-co2down.jp/subsidy/fc-bus-2",
+   "checked": "2026-12-27"
   },
   {
    "id": "tokyo-av-social-acceptance",
@@ -1713,7 +1713,7 @@
    "use": "自動運転車の試乗会や展示会を開き、住民の不安や利用意向を調べられる。ロボタクシー導入前の地域の理解づくりに使える。",
    "steps": [],
    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/kotsu_butsuryu/kotsuseisaku/kotsu_suishin/jido_unten_torikumi/jido_unten_jissou",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "tokyo-av-service-grant",
@@ -1739,7 +1739,7 @@
    "use": "デマンド交通などに自動運転車を入れる費用に使える可能性がある。タクシー会社が対象になるかは都に確認が必要。",
    "steps": [],
    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/kotsu_butsuryu/kotsuseisaku/kotsu_suishin/jido_unten_torikumi/jido_unten_bas2",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "tokyo-taxi-fuel-support",
@@ -1757,13 +1757,13 @@
    ],
    "amount": "対象車両1台につき18,000円（対象期間：令和8年7月1日〜令和9年3月31日）",
    "period": "令和8年10月30日〜12月24日（電子申請は23時59分まで、郵送は当日消印有効）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-24",
    "useKind": "関連する",
    "use": "燃料費の負担を軽くする経営支援。ロボタクシーとの関係は薄い。",
    "steps": [],
    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/bunyabetsu/kotsu_butsuryu/nenryou_koutou_taisaku.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "saitama-transport-productivity",
@@ -1783,13 +1783,13 @@
    ],
    "amount": "生産性向上（配車アプリ、運行管理・日報・勤怠・シフトのシステムなど）：経費の2/3以内・上限500万円（賃上げする事業者は4/5以内・上限600万円）。利便性向上（UDタクシー・福祉タクシー、キャッシュレス決済機器など）：1/2以内・上限350万円、UDタクシー等の車両は1両30万円",
    "period": "2次募集は令和8年12月25日まで（予算に達したら早く終了）。事業の完了期限は令和9年2月26日",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "準備に使える",
    "use": "配車アプリや運行管理システム、キャッシュレス機器を入れて、ロボタクシーの配車・運行管理の下地をつくれる。",
    "steps": [],
    "url": "https://www.pref.saitama.lg.jp/a0109/seisansei/index.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "saitama-transport-dx-compact",
@@ -1816,7 +1816,7 @@
    "use": "AIオンデマンド交通や自動運転バス、配車システムの導入に使える。市町村と組めばロボタクシー型の新しい移動サービスの導入準備に使える。",
    "steps": [],
    "url": "https://www.pref.saitama.lg.jp/a0109/dxcompact.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "saitama-transport-jinzai",
@@ -1841,7 +1841,7 @@
    "use": "運転手の二種免許取得や採用活動の費用を軽くできる。ロボタクシー移行期の運行・監視要員の確保にもつながる。",
    "steps": [],
    "url": "https://www.pref.saitama.lg.jp/a0109/driver2.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "hidaka-transport-ninaite",
@@ -1866,7 +1866,7 @@
    "use": "新しい運転手の二種免許の費用を補える。人材確保の支援でロボタクシーとの関係は間接的。",
    "steps": [],
    "url": "https://www.city.hidaka.lg.jp/life_procedure/1/kotsuseisaku/35076.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "chiba-next-gen-vehicle-transport",
@@ -1885,14 +1885,14 @@
     "EV・充電"
    ],
    "amount": "EVタクシー等の車両：国の補助額の1/2（太陽光発電やソーラーカーポートを設置する場合）、それ以外は1/4。FCタクシー等：国の補助額の1/2。充電設備：経費の1/3（1台上限150万円）または1/6（上限75万円）。蓄電池・ソーラーカーポートも対象。1事業者の上限2,000万円",
-   "period": "車両：令和8年5月1日〜令和9年3月5日（導入後に申請）。充電設備など：令和8年5月1日〜12月24日（交付決定前の着工・発注は不可）。予算がなくなり次第終了",
+   "period": "車両：令和8年5月1日〜令和9年3月5日（導入後に申請。予算がなくなり次第終了）。充電設備・蓄電池・ソーラーカーポートなどの設備は令和8年12月24日で受付終了し、現在は車両のみ受付",
    "status": "受付中",
    "deadline": "2027-03-05",
    "useKind": "準備に使える",
    "use": "EVタクシーと営業所の充電設備をまとめて整えられる。ロボタクシーの拠点になる充電環境の準備に使える。",
    "steps": [],
    "url": "https://www.pref.chiba.lg.jp/ontai/hojo/koutsu-hojo-index.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "chiba-fukushi-taxi",
@@ -1943,7 +1943,7 @@
    "use": "新しい技術による交通DXや交通の再編に使える。市町村と組んで、デマンド交通や新しい移動サービスを試す準備になる。国の同名事業とは別の県の補助金。",
    "steps": [],
    "url": "https://www.pref.chiba.lg.jp/koukei/re-design/hojokin.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kanagawa-commercial-ev",
@@ -1961,14 +1961,14 @@
     "EV・充電"
    ],
    "amount": "EVタクシー：経費の1/3（上限100万円）",
-   "period": "令和8年4月30日〜12月28日17時（予算がなくなり次第終了。8月24日時点でEVタクシー等の申請額が予算の9割を超えた）",
-   "status": "受付中",
-   "deadline": "2026-12-28",
+   "period": "令和8年4月30日〜12月28日17時の予定だったが、EVタクシー等は令和8年12月8日に予算額に達したため受付を終了（EVバスのみ受付継続）",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-08",
    "useKind": "準備に使える",
    "use": "EVタクシーを導入して電動車の運行・充電に慣れておける。ロボタクシーの車両はEVが中心なので下地になる。",
    "steps": [],
    "url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/commercal-ev_r8.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-13"
   },
   {
    "id": "kanagawa-ev-quick-charger",
@@ -1987,14 +1987,14 @@
     "EV・充電"
    ],
    "amount": "経費の1/3。上限は新設（50kW以上）200万円、入れ替え100万円（国の補助がある場合は経費から国の額を引いた額が上限）",
-   "period": "令和8年4月30日〜12月28日17時（予算がなくなり次第終了）",
+   "period": "令和8年4月30日〜12月28日17時（予算がなくなり次第終了。11月2日時点で申請額が予算の7割を超えた）",
    "status": "受付中",
    "deadline": "2026-12-28",
    "useKind": "準備に使える",
    "use": "営業所に急速充電器を置ける。ロボタクシーを多く走らせるときの充電拠点づくりに使える。",
    "steps": [],
    "url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/quick-charge-r8.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yokohama-ud-taxi",
@@ -2070,7 +2070,7 @@
    "use": "若い人や女性を採用する取組・職場環境づくりに使え、将来の遠隔監視や保安の担い手を確保する土台になる。",
    "steps": [],
    "url": "https://www.pref.niigata.lg.jp/site/koutsuseisaku/0656278.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "niigata-idou-shudan",
@@ -2098,7 +2098,7 @@
    "use": "市町村と組んで乗合タクシーの実証やAIデマンド・キャッシュレスを入れられ、将来の自動運転サービスの計画づくりにも使える（自動運転は要綱に明記なし。対象になるかは県に確認）。",
    "steps": [],
    "url": "https://www.pref.niigata.lg.jp/site/koutsuseisaku/maas.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "niigata-rideshare",
@@ -2150,7 +2150,7 @@
    "use": "運転手の採用を続けながら、将来ロボタクシーの遠隔監視や保安を担える人材の候補を確保できる。",
    "steps": [],
    "url": "https://www.city.tokamachi.lg.jp/material/files/group/3/koutsuuzinzaikakuho_youkou.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "toyama-koutsu-jinzai-teichaku",
@@ -2175,7 +2175,7 @@
    "use": "二種免許の取得や休憩環境の整備で運転手を確保・定着させ、将来の遠隔監視・保安要員の候補を育てられる。",
    "steps": [],
    "url": "https://wwwtb.mlit.go.jp/hokushin/content/000374591.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "toyama-kyosou-idou-service",
@@ -2201,7 +2201,7 @@
    "use": "市町村と地域が一緒に新しい移動サービスを立ち上げる費用に使え、タクシー会社が運行を担えば将来の自動運転サービスへの足がかりになる。",
    "steps": [],
    "url": "https://wwwtb.mlit.go.jp/hokushin/content/000374591.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "toyama-koutsu-machizukuri-toushi",
@@ -2217,7 +2217,7 @@
    "fields": [
     "配車・DX"
    ],
-   "amount": "交通事業者の要望をふまえた市町村の事業：1/2以内（拠点駅関連は上限500万円、その他は上限250万円）。その他の事業：1/3以内（拠点駅関連は上限333万円、その他は上限166万円）",
+   "amount": "交通事業者の要望をふまえた市町村の事業：1/2以内（拠点駅関連は上限500万円、その他は上限250万円）。その他の事業：1/3以内（拠点駅関連は上限333万3千円、その他は上限166万6千円）。いずれも市町村の負担額まで",
    "period": "令和8年度予算600万円。受付期間は確認中",
    "status": "受付時期を確認中",
    "deadline": "",
@@ -2225,7 +2225,7 @@
    "use": "駅前のタクシー乗り場や乗り継ぎの改善など、バス・タクシーを使いやすくする市町村の投資に使え、将来の自動運転車の乗降場所づくりの検討にもつながる。",
    "steps": [],
    "url": "https://wwwtb.mlit.go.jp/hokushin/content/000374591.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kanazawa-jigyousya-ev",
@@ -2250,7 +2250,7 @@
    "use": "EVを1台入れて、電動車の運行・充電の経験を積める。事業用（緑ナンバー）のタクシー車両が対象になるかは市に確認が必要。",
    "steps": [],
    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/zeroc/ondankataisaku/jigyousyamukehojokin/7433.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "fukui-ev-charging-infra",
@@ -2270,13 +2270,13 @@
    ],
    "amount": "急速充電器（蓄電池付きを含む。90kW以上は対象外）の費用の1/2、上限150万円（国の補助と合わせて最大3/4まで）。嶺南地域は上限50万円を上乗せ",
    "period": "交付申請 2026年4月17日〜2026年12月25日（12時必着）。予算に達した時点で終了。実績報告は2027年2月26日まで",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "準備に使える",
    "use": "営業所に急速充電器を置いておくと、EVタクシーや将来の自動運転EVの充電拠点として使える。",
    "steps": [],
    "url": "https://www.pref.fukui.lg.jp/doc/dengen/shin-energy/jyuden.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "fukui-fukuiku-taxi",
@@ -2300,7 +2300,7 @@
    "use": "子育て世帯の送迎の実績と信頼を積み、将来ロボタクシーを地域の暮らしの足として受け入れてもらう土台になる。",
    "steps": [],
    "url": "https://www.pref.fukui.lg.jp/doc/kodomo/fukuiku-taxi-jigyousya_d/fil/zisshiyoukou.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamanashi-ev-taxi",
@@ -2319,13 +2319,13 @@
    ],
    "amount": "車両本体価格に対し、電気タクシー1/4（1台上限110万円）、燃料電池タクシー1/5（1台上限80万円）、プラグインハイブリッドタクシー1/4（1台上限60万円）。タクシー専用の充電設備（本体価格、工事費は除く）も対象（率と上限は交付要綱の別表で確認中）",
    "period": "令和8年4月13日〜12月25日。令和9年2月26日までに事業を終えて実績報告",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "準備に使える",
    "use": "EVタクシーと営業所の充電設備をそろえておくと、電動のロボタクシー車両を受け入れる充電・運行の下地になる。",
    "steps": [],
    "url": "https://www.pref.yamanashi.jp/chiiki-ene/evtaxi-hojo/evtaxi-hojo.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "yamanashi-ud-taxi",
@@ -2350,7 +2350,7 @@
    "use": "車いすのまま乗れる車両の運行経験を積むと、ロボタクシーでも高齢者・障害者に対応する運び方を考える材料になる。",
    "steps": [],
    "url": "https://www.pref.yamanashi.jp/chiiki-jks/koutsu/r5udtaxi.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamanashi-quick-charger",
@@ -2370,7 +2370,7 @@
    ],
    "amount": "定額（上限220万円）",
    "period": "令和8年4月13日〜11月30日。先着順で、予算を超えた日に受付終了",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-11-30",
    "useKind": "準備に使える",
    "use": "急速充電器があれば、EVタクシーやEVのロボタクシーを短い時間で充電して回せる。",
@@ -2395,7 +2395,7 @@
    ],
    "amount": "タクシー1台につき2万円（貸切バス・貨物車は車種により1.5万〜2.5万円）",
    "period": "令和8年11月30日まで（予算に達したら終了）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-11-30",
    "useKind": "関連する",
    "use": "燃料高騰の一時的な支援で、ロボタクシーとの関係は薄い。経営を安定させ、新しい取り組みに回す余力をつくる助けになる。",
@@ -2426,7 +2426,7 @@
    "use": "運転手の採用を支える制度。ロボタクシー時代にも必要な遠隔監視・運行管理の人材を集める入り口にできる。",
    "steps": [],
    "url": "https://www.pref.nagano.lg.jp/kotsu/driver.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "nagano-ev-charger",
@@ -2452,7 +2452,7 @@
    "use": "観光地や空白地域に急速充電器をつくると、EVタクシーやEVのロボタクシーが長い距離を走れる環境になる。",
    "steps": [],
    "url": "https://www.pref.nagano.lg.jp/zerocarbon/inhurahozyokin.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "nagano-taxi-app",
@@ -2476,7 +2476,7 @@
    "use": "配車アプリを入れておくと、アプリで呼ぶ・払う形に利用者が慣れ、ロボタクシーの配車につなげやすい。",
    "steps": [],
    "url": "https://wwwtb.mlit.go.jp/hokushin/content/000374593.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "chikuma-bus-taxi-support",
@@ -2495,7 +2495,7 @@
    ],
    "amount": "タクシー（定員11人未満）1台につき3万円。バス（定員11人以上）1台につき10万円",
    "period": "令和8年9月1日〜11月30日（郵送は当日消印有効）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-11-30",
    "useKind": "関連する",
    "use": "運行を続けるための一時的な支援で、ロボタクシーとの関係は薄い。",
@@ -2526,7 +2526,7 @@
    "use": "営業所に普通充電設備を置くと、夜間にEV車両をまとめて充電する運用を試せる。",
    "steps": [],
    "url": "https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/jisedaijyuukyuuden.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "gifu-fuel-support",
@@ -2569,14 +2569,14 @@
     "経営支援"
    ],
    "amount": "過疎地域・辺地を通る系統などは1/3、それ以外は1/4（基準経費や財政力に応じた上限あり）",
-   "period": "確認中（毎年度の制度。要綱は令和7年4月1日改正）",
-   "status": "受付時期を確認中",
+   "period": "毎年度11月20日までに申請（要綱は令和7年4月1日改正）。令和8年度の期限は過ぎた",
+   "status": "終了（次回の参考）",
    "deadline": "",
    "useKind": "関連する",
    "use": "市町村が地域の足をタクシー会社と一緒に守る財源。将来の自動運転による代替運行を考える土台になる。",
    "steps": [],
    "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/442084.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-06"
   },
   {
    "id": "takayama-digital",
@@ -2601,7 +2601,7 @@
    "use": "運行管理や配車のソフト・クラウドを入れる費用に使え、データで車を動かす仕組みづくりを始められる。",
    "steps": [],
    "url": "https://www.city.takayama.lg.jp/shisei/1000067/1002790/1002803/1018109.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "ogaki-bukka-support",
@@ -2627,7 +2627,7 @@
    "use": "一般の中小企業向けで、ロボタクシーとの関係は薄い。人材確保や生産性向上の小さな取り組みに使える。",
    "steps": [],
    "url": "https://www.city.ogaki.lg.jp/0000066849.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "aichi-ev-taxi-senshin",
@@ -2653,7 +2653,7 @@
    "use": "EVタクシーを先に入れて、充電・運行の経験を積める。ロボタクシーの多くはEVなので、車両運用の下地になる。",
    "steps": [],
    "url": "https://www.pref.aichi.jp/soshiki/ondanka/car-subsidy.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "aichi-charging-infra",
@@ -2679,7 +2679,7 @@
    "use": "営業所や車庫に急速充電器を置き、EVタクシー・将来のロボタクシーの充電拠点を作れる。",
    "steps": [],
    "url": "https://www.pref.aichi.jp/soshiki/ondanka/evphvinfra-subsidy.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "aichi-fc-taxi-donyu",
@@ -2705,7 +2705,7 @@
    "use": "電動車（燃料電池車）のタクシーを入れ、次世代車両の運用に慣れておける。",
    "steps": [],
    "url": "https://www.pref.aichi.jp/site/suiso-fcv/fcv-taxi.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "aichi-fc-commercial-fuel",
@@ -2732,7 +2732,7 @@
    "use": "燃料電池タクシーの燃料代を下げ、次世代車両を続けて走らせやすくする。",
    "steps": [],
    "url": "https://www.pref.aichi.jp/site/suiso-fcv/nenryo.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "aichi-taxi-nenyu-shienkin-2026",
@@ -2806,7 +2806,7 @@
    "use": "県の燃料電池タクシー補助と合わせて次世代車両を入れやすくなる。自動運転の実証が多い豊田市で、新しい車両の運用経験を積める。",
    "steps": [],
    "url": "https://www.city.toyota.aichi.jp/shisei/1073254/kankyoumodeltoshi/1069874/1076828.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "shizuoka-taxi-bukka-shienkin",
@@ -2880,7 +2880,7 @@
    "use": "車いす対応の車を増やし、ロボタクシーでも必要になるだれでも乗れるサービスづくりの下地になります。",
    "steps": [],
    "url": "https://www.pref.shiga.lg.jp/ra00/23845.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "shiga-bus-taxi-driver-kakuho",
@@ -2931,7 +2931,7 @@
    "use": "営業所にEV用の充電設備を置き、電動のロボタクシーを受け入れる充電の拠点を先に作れます。事業用（緑ナンバー）の車が対象かは窓口に確認が必要です。",
    "steps": [],
    "url": "https://www.pref.shiga.lg.jp/kensei/koho/e-shinbun/bosyuu/349924.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "otsu-ud-taxi",
@@ -2956,7 +2956,7 @@
    "use": "県の補助と合わせて車いす対応の車を増やし、だれでも乗れるサービスの経験を積めます。",
    "steps": [],
    "url": "https://www.city.otsu.lg.jp/material/files/group/26/gaiyou_2.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kyoto-pref-hitodebusoku",
@@ -2982,7 +2982,7 @@
    "use": "運転手の採用や働く環境の改善に使え、ロボタクシー導入までの人手不足を乗り切る支えになります。",
    "steps": [],
    "url": "https://www.pref.kyoto.jp/kotsu/documents/hitodebusoku.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kyoto-pref-public-rideshare-riyo",
@@ -3007,7 +3007,7 @@
    "use": "地域の移動サービスの利用を増やす取組に使え、将来の自動運転サービスにつながる需要づくりを自治体と一緒に進められます。",
    "steps": [],
    "url": "https://www.pref.kyoto.jp/kotsu/documents/riyoushien.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kyoto-city-ev-taxi",
@@ -3033,7 +3033,7 @@
    "use": "EVタクシーを先に走らせ、充電や電動車の運行管理に慣れておくことで、電動のロボタクシーへの切り替えがしやすくなります。",
    "steps": [],
    "url": "https://www.city.kyoto.lg.jp/kankyo/page/0000325007.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "nara-jigyosho-energy-v2h",
@@ -3053,13 +3053,13 @@
    ],
    "amount": "経費の3分の2。V2H（EVとの充放電設備）は上限30万円、定置用蓄電池は上限160万円、省エネ設備は上限400万円など",
    "period": "交付申請は令和8年6月25日〜12月11日必着（先着順・予算がなくなり次第終了）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-11",
    "useKind": "準備に使える",
    "use": "営業所にV2Hや蓄電池を置き、EVタクシーの充電と停電時の電源確保を準備できます。車両そのものは対象外です。",
    "steps": [],
    "url": "https://www.pref.nara.lg.jp/documents/684/koufushinsei_tebiki.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-13"
   },
   {
    "id": "osaka-pref-ud-taxi-r8",
@@ -3177,7 +3177,7 @@
    ],
    "amount": "運行管理システムなどのDX化は4分の1以内、ICTによる利便性向上（多言語タブレットなど）は3分の1以内、キャッシュレス決済の導入・更新は6分の1か「経費から国の補助を引いた額の4分の1」の低い方以内。1者あたり上限150万円",
    "period": "募集は令和8年11月20日まで。対象期間は令和8年4月1日〜令和9年2月28日",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-11-20",
    "useKind": "準備に使える",
    "use": "運行管理システムやキャッシュレス決済を入れられます。ロボタクシーの遠隔監視・運行管理につながるデータと仕組みの下地になります。",
@@ -3208,7 +3208,7 @@
    "use": "二種免許の取得費用を支え、乗務員を確保できます。ロボタクシー導入までの移行期の運行体制づくりに役立ちます。",
    "steps": [],
    "url": "https://web.pref.hyogo.lg.jp/ks05/20240110.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kobe-ud-taxi-r8",
@@ -3250,13 +3250,13 @@
    ],
    "amount": "経費の2分の1、1者あたり上限500万円。音声案内メーター、配車アプリ、キャッシュレス決済機器などDXにつながるシステムの導入費",
    "period": "第3次受付は令和8年7月30日〜12月25日（消印有効）。予算に達し次第終了",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "準備に使える",
    "use": "配車アプリや運行管理システムを入れられます。ロボタクシーの配車・遠隔管理につながるデジタル化の下地になります。",
    "steps": [],
    "url": "https://www.pref.wakayama.lg.jp/prefg/020500/d00222050.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "wakayama-taxi-ud-r8",
@@ -3274,13 +3274,13 @@
    ],
    "amount": "定額。レベル1は1両60万円、レベル準1は1両40万円",
    "period": "第3次受付は令和8年7月30日〜12月25日（消印有効）。予算に達し次第終了",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "関連する",
    "use": "車いすで乗れる車両をそろえられます。観光地での高齢者・訪日客の移動を支える車両づくりになります。",
    "steps": [],
    "url": "https://www.pref.wakayama.lg.jp/prefg/020500/d00222050.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "wakayama-taxi-roudoukankyo-r8",
@@ -3296,15 +3296,15 @@
    "fields": [
     "人材"
    ],
-   "amount": "経費の2分の1、1者あたり上限50万円（更衣室・休憩室・トイレなどの整備・改修）",
+   "amount": "経費の2分の1または3分の1（条件による）、1者あたり上限50万円（更衣室・休憩室・トイレなどの整備・改修）",
    "period": "第3次受付は令和8年7月30日〜12月25日（消印有効）。予算に達し次第終了",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "関連する",
    "use": "乗務員が働きやすい職場をつくり、人材を確保できます。ロボタクシーとの関係は間接的です。",
    "steps": [],
    "url": "https://www.pref.wakayama.lg.jp/prefg/020500/d00222050.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "wakayama-taxi-driver-kakuho-r8",
@@ -3353,7 +3353,7 @@
    "use": "予約・配車の通信設備を入れ、オンデマンド運行のデータと運用を積み上げられる。将来の自動運転オンデマンド運行の下地になる。",
    "steps": [],
    "url": "https://www.city.tottori.lg.jp/uploaded/attachment/49857.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "shimane-untenshu-ikusei",
@@ -3378,7 +3378,7 @@
    "use": "新しい運転手の採用・育成費を軽くできる。自動運転の時代にも必要な運行管理・遠隔監視の人材づくりにつながる。",
    "steps": [],
    "url": "https://www.pref.shimane.lg.jp/admin/region/access/bus/untensyuikusei_sien.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "shimane-shokuba-kankyo",
@@ -3431,7 +3431,7 @@
    "use": "配車アプリ・キャッシュレス・運行管理システムを入れ、ロボタクシーの配車・運行データの土台をつくれる。二種免許取得やUDタクシー購入にも使える。",
    "steps": [],
    "url": "https://www.pref.okayama.lg.jp/page/968928.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "okayama-ev-fcv-jigyosha",
@@ -3457,7 +3457,7 @@
    "use": "EVタクシーを導入し、充電・電費の運用ノウハウを先に積める。ロボタクシー車両の多くはEVのため、その下地になる。",
    "steps": [],
    "url": "https://www.pref.okayama.lg.jp/page/1027212.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "okayama-antei-shienkin",
@@ -3476,13 +3476,13 @@
    ],
    "amount": "対象車両1台あたり定額。タクシー12,000円、バス37,000円",
    "period": "令和8年10月19日～12月18日17時（郵送は消印有効）。令和8年4月1日～9月30日に使った車両が対象",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-18",
    "useKind": "関連する",
    "use": "燃料高騰の負担を軽くする経営支援。ロボタクシーとの直接の関係は薄い。",
    "steps": [],
    "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/423218.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-13"
   },
   {
    "id": "okayama-city-nishu-menkyo",
@@ -3507,7 +3507,7 @@
    "use": "運転手の確保を進め、自動運転への移行期も運行を続けられる体制をつくれる。",
    "steps": [],
    "url": "https://www.city.okayama.jp/jigyosha/0000052342.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "hiroshima-nenyuhi-kinkyu-r8",
@@ -3532,7 +3532,7 @@
    "use": "燃料高騰の負担を軽くする経営支援。ロボタクシーとの直接の関係は薄い。",
    "steps": [],
    "url": "https://www.pref.hiroshima.lg.jp/uploaded/life/1129687_9709162_misc.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kure-kotsu-nenyu-kyufukin",
@@ -3582,7 +3582,7 @@
    "use": "短時間勤務の運転手を増やし、移行期の運行体制を保てる。",
    "steps": [],
    "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/237557.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "yamaguchi-jinzai-dx",
@@ -3634,7 +3634,7 @@
    "use": "採用時の後押しとして求人で案内でき、運転手の確保につながる。",
    "steps": [],
    "url": "https://www.city.hikari.lg.jp/material/files/group/155/kyuuhukinyoukou_r8.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "hofu-taxi-haisha-app",
@@ -3650,15 +3650,15 @@
    "fields": [
     "配車・DX"
    ],
-   "amount": "配車アプリの導入費の一部を補助（金額・補助率は確認中）",
-   "period": "令和8年度の新規事業。受付時期は確認中",
-   "status": "受付時期を確認中",
-   "deadline": "",
+   "amount": "配車アプリの導入費の4分の1（千円未満切捨て）。車両1台あたり上限7万5千円（車両1台にアプリ用端末1台）",
+   "period": "令和8年4月1日〜令和9年2月26日。配車アプリの導入期限は令和9年3月31日",
+   "status": "受付中",
+   "deadline": "2027-02-26",
    "useKind": "準備に使える",
    "use": "位置情報を使う配車アプリを入れ、ロボタクシーの配車に通じる仕組みと利用データを先に整えられる。",
    "steps": [],
-   "url": "https://www.city.hofu.yamaguchi.jp/uploaded/attachment/147795.pdf",
-   "checked": "2026-11-19"
+   "url": "https://www.city.hofu.yamaguchi.jp/soshiki/3/taxi-haisya.html",
+   "checked": "2026-12-27"
   },
   {
    "id": "tokushima-inbound-taxi-service",
@@ -3758,7 +3758,7 @@
    "use": "車内のキャッシュレス決済と多言語対応を整えておくと、無人のロボタクシーでも支払いと案内ができる下地になります。",
    "steps": [],
    "url": "https://www.awanavi.jp/archives/71543",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kagawa-driver-kakuho",
@@ -3777,13 +3777,13 @@
    ],
    "amount": "タクシー：普通二種免許の取得1人5万円まで、広報活動1事業5万円まで（年10万円・2事業まで）。バス：大型二種免許1人10万円まで、広報活動1事業10万円まで（年20万円まで）",
    "period": "令和8年11月2日〜12月18日（令和8年1月1日以降の免許取得が対象）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-18",
    "useKind": "関連する",
    "use": "運転手の確保に使えます。ロボタクシーとの直接の関係は薄い制度です。",
    "steps": [],
    "url": "https://www.pref.kagawa.lg.jp/kotsu/kotsu/topics/r8untensyu.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-13"
   },
   {
    "id": "kagawa-ud-taxi",
@@ -3807,7 +3807,7 @@
    "use": "車いすで乗れる車両を増やせます。将来のロボタクシーでも誰でも乗れることが求められるため、その考え方の準備になります。",
    "steps": [],
    "url": "https://www.pref.kagawa.lg.jp/kotsu/kotsu/topics/r8udtaxi.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "takamatsu-koukyoukoutsu-shienkin",
@@ -3832,7 +3832,7 @@
    "use": "運行を続けるための支援金です。ロボタクシーとの直接の関係は薄い制度です。",
    "steps": [],
    "url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/machidukuri/sogotoshikoutu/tokubetsushien.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "niihama-bus-taxi-jinzai",
@@ -3857,7 +3857,7 @@
    "use": "運転手の確保に使えます。ロボタクシーとの直接の関係は薄い制度です。",
    "steps": [],
    "url": "https://www.city.niihama.lg.jp/soshiki/koutsu/bus-taxi-zinzaikakuho.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kochi-taxi-vehicle",
@@ -3900,13 +3900,13 @@
    ],
    "amount": "1/3以内・1人8万円まで（令和8年4月1日以降に入校・支払った教習費）",
    "period": "令和8年12月1日〜令和9年1月15日17時必着",
-   "status": "公募予定",
+   "status": "受付中",
    "deadline": "2027-01-15",
    "useKind": "関連する",
    "use": "運転手の確保に使えます。ロボタクシーとの直接の関係は薄い制度です。",
    "steps": [],
    "url": "https://www.pref.kochi.lg.jp/doc/2026031000282/",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "fukuoka-pref-ud-taxi-r8",
@@ -3950,13 +3950,13 @@
    ],
    "amount": "補助率1/2。1事業所あたり上限：職場環境整備支援（施設・設備の改修や導入、職場環境の情報発信）50万円、外国人雇用支援（就業・生活環境の改善）30万円",
    "period": "交付申請は令和8年12月18日17時まで（郵送または持参）。対象事業は令和8年4月1日〜令和9年2月28日",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-18",
    "useKind": "関連する",
    "use": "働きやすい職場づくりや外国人ドライバーの受け入れで運転手を確保し、ロボタクシー導入までの運行体制を保てる。",
    "steps": [],
    "url": "https://www.pref.fukuoka.lg.jp/contents/untensyusannyu.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-13"
   },
   {
    "id": "fukuoka-pref-eco-tire",
@@ -3981,7 +3981,7 @@
    "use": "燃費を下げて経営コストを抑える支援で、ロボタクシーとの関係は薄い。浮いた費用を将来の設備投資に回せる。",
    "steps": [],
    "url": "https://www.pref.fukuoka.lg.jp/contents/ekotaiya.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kitakyushu-ud-taxi-r8",
@@ -4031,7 +4031,7 @@
    "use": "営業所に充電設備を置き、EVタクシーの運行に慣れておける。ロボタクシーの多くはEVなので、充電の拠点づくりにつながる。",
    "steps": [],
    "url": "https://www.city.fukuoka.lg.jp/kankyo/j-suishin/hp/bc_hojo.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "saga-ud-taxi",
@@ -4055,7 +4055,7 @@
    "use": "車いすの人も乗れる車両を増やし、だれでも使える移動サービスの経験を積める。ロボタクシー時代のバリアフリー対応の下地になる。",
    "steps": [],
    "url": "https://www.pref.saga.lg.jp/kiji00374164/3_74164_388741_up_youq1oke.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "saga-kotsu-taisaku",
@@ -4084,7 +4084,7 @@
    "use": "EVタクシーと充電設備、デジタル機器を1つの制度で入れられる。電動車の運行とデジタル化を進め、ロボタクシー受け入れの下地を作れる。",
    "steps": [],
    "url": "https://www.pref.saga.lg.jp/kiji00374164/3_74164_388740_up_k3i742hm.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "saga-taxi-riyo-challenge",
@@ -4108,7 +4108,7 @@
    "use": "利用者を増やす取り組みの支援で、ロボタクシーとの関係は薄い。新しい乗り方の体験会やPRに使えば、将来の自動運転サービスの利用者づくりにもつながる。",
    "steps": [],
    "url": "https://www.pref.saga.lg.jp/kiji00374164/3_74164_388740_up_k3i742hm.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "nagasaki-city-untenshi-kakuho",
@@ -4211,7 +4211,7 @@
    "use": "国の補助に上乗せして電動タクシー（燃料電池車）を入れられる。電動車の運行・燃料補給の経験が、ロボタクシーの車両運用の下地になる。",
    "steps": [],
    "url": "https://www.pref.oita.jp/soshiki/14340/fc-taxi.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "oita-kei-ev-charger-r8",
@@ -4236,7 +4236,7 @@
    "use": "軽EVのタクシーや営業所の充電設備を入れ、EVの運行と充電に慣れておける。ロボタクシーもEVが中心なので、その下地になる。",
    "steps": [],
    "url": "https://www.pref.oita.jp/soshiki/13090/keidennki-hojo.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kumamoto-taxi-fuel-r8",
@@ -4254,13 +4254,13 @@
    ],
    "amount": "タクシー1台あたり：ガソリン車2.6万円、軽油車3.9万円、LPG車5万円、ガソリン・LPG併用車3.8万円、電気自動車1,000円（令和8年4〜9月に熊本運輸支局へ登録されている台数で計算。期間中ずっと車検切れの車は除く）",
    "period": "令和8年10月9日〜12月25日（対象期間は令和8年4月〜9月）",
-   "status": "受付中",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-25",
    "useKind": "関連する",
    "use": "燃料高騰の負担を軽くする支援金で、ロボタクシーとの直接の関係は薄い。浮いた資金を次の投資の準備に回せる。",
    "steps": [],
    "url": "https://koutsu-nenryo-kumamoto.jp/",
-   "checked": "2026-11-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "kumamoto-saishuppatsu",
@@ -4279,13 +4279,13 @@
    ],
    "amount": "施設・設備の復旧費に対し、中小企業者等は3/4、中堅企業は1/2。1事業者あたり上限3億円（多重被災事業者・特定被災事業者は上限15億円）",
    "period": "第1次 令和8年10月1日〜10月26日、第2次 11月2日〜11月17日（終了）、第3次 12月1日〜12月16日（以降は決まり次第公表）",
-   "status": "公募予定",
+   "status": "終了（次回の参考）",
    "deadline": "2026-12-16",
    "useKind": "関連する",
    "use": "地震で傷んだ営業所や設備の復旧に使える経営支援で、ロボタクシーとの直接の関係は薄い。復旧のときに充電設備などを見直すきっかけになる。",
    "steps": [],
    "url": "https://www.pref.kumamoto.jp/soshiki/61/280961.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-13"
   },
   {
    "id": "kumamoto-shinjidai-kokyokotsu",
@@ -4311,7 +4311,7 @@
    "use": "駅から先の二次交通を新しく走らせる実証に使える。将来ロボタクシーで置き換える区間の需要や運行データを先に集められる。",
    "steps": [],
    "url": "https://www.pref.kumamoto.jp/soshiki/25/271384.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "miyazaki-ud-taxi",
@@ -4335,7 +4335,7 @@
    "use": "車いすの人も乗れるUD車両と研修の経験は、ロボタクシーで高齢者・障害者を運ぶときの乗降サポートの準備になる。",
    "steps": [],
    "url": "https://www.pref.miyazaki.lg.jp/documents/98009/98009_20260317092720-1.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "miyazaki-driver-kakuho",
@@ -4360,7 +4360,7 @@
    "use": "二種免許の取得を支えて乗務員を確保できる。ロボタクシー導入までの間の運行体制と、将来の遠隔監視・乗客対応の担い手づくりにつながる。",
    "steps": [],
    "url": "https://www.pref.miyazaki.lg.jp/documents/112192/82505_20260615094000-1.pdf",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kagoshima-jinzai-saiyo",
@@ -4385,7 +4385,7 @@
    "use": "採用と二種免許の取得費を補い、乗務員を確保できる。ロボタクシー導入までの運行体制づくりに役立つ。",
    "steps": [],
    "url": "https://www.pref.kagoshima.jp/ac08/zinzaikakuho.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kagoshima-jinzai-kankyo",
@@ -4410,7 +4410,7 @@
    "use": "女性や若い人も働きやすい職場を整えて人を集められる。営業所の改修は、将来の遠隔監視室や車両整備の拠点づくりにも合わせやすい。",
    "steps": [],
    "url": "https://www.pref.kagoshima.jp/ac08/zinzaikakuho2.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "kagoshima-city-nishu-menkyo",
@@ -4435,7 +4435,7 @@
    "use": "新しく採用した乗務員の二種免許取得を支えて人手を確保できる。ロボタクシー導入までの運行と、将来の乗客対応の担い手づくりにつながる。",
    "steps": [],
    "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/kotuseisaku/rosenbus-taxi-untensha/shushokushoreikin.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
   },
   {
    "id": "okinawa-driver-kakuho-r8",
@@ -4486,7 +4486,1625 @@
    "use": "離島の営業所でEVと充電設備を先に入れておくと、電動のロボタクシーを受け入れる充電・運行の下地になる。",
    "steps": [],
    "url": "https://www.pref.okinawa.jp/kurashikankyo/kankyo/1004684/1035981.html",
-   "checked": "2026-11-19"
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "otsu-nishu-menkyo-r8",
+   "name": "大津市一般乗用旅客自動車運送事業者第二種運転免許取得支援事業補助金（令和8年度）",
+   "org": "大津市",
+   "level": "市町村",
+   "pref": "滋賀県",
+   "city": "大津市",
+   "who": "大津市域交通圏でタクシー事業の許可を持つ事業者（1人1車制の個人タクシーは対象外）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "従業者1人につき、12万円か経費の2分の1のどちらか少ない額（1人1回まで）",
+   "period": "令和8年4月1日〜令和8年12月25日",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-25",
+   "useKind": "直接使える",
+   "use": "二種免許を持たない人を雇い、会社のお金で免許を取らせるときの費用を補えます。取得した人が1か月以上働くことが条件です。",
+   "steps": [],
+   "url": "https://www.city.otsu.lg.jp/soshiki/036/1801/g/kotsu/63169.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "himeji-midori-jisedai-r8",
+   "name": "令和8年度 姫路市運送事業用次世代自動車等導入促進補助金（緑ナンバー）",
+   "org": "姫路市",
+   "level": "市町村",
+   "pref": "兵庫県",
+   "city": "姫路市",
+   "who": "姫路市内に使用の本拠を置くタクシー事業者・バス事業者と、その車を貸すリース事業者",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "電気タクシー：車両本体価格の4分の1（上限100万円）。LPGハイブリッドタクシー：10分の1（上限30万円）。新車のみ",
+   "period": "令和8年4月21日〜令和9年1月29日（先着順。予算がなくなれば終了。令和8年10月14日時点の残りは370万円）",
+   "status": "受付中",
+   "deadline": "2027-01-29",
+   "useKind": "直接使える",
+   "use": "電気タクシーやLPGハイブリッドタクシーを買うときの費用を補えます。車の登録の前に申請が必要です。",
+   "steps": [],
+   "url": "https://www.city.himeji.lg.jp/kurashi/0000002499.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "amagasaki-green-vehicle-taxi-r8",
+   "name": "尼崎市グリーンビークル普及促進事業費補助金（運送事業者向け・緑ナンバー／令和8年度）",
+   "org": "尼崎市",
+   "level": "市町村",
+   "pref": "兵庫県",
+   "city": "尼崎市",
+   "who": "尼崎市内に事業所があり、車の使用の本拠も市内のタクシー事業者と、そのリース事業者（国の商用車等の電動化促進事業の補助を受けることが条件）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "電気タクシー：1台10万円。燃料電池タクシー：1台60万円（新車のみ）",
+   "period": "令和8年6月22日から受付。登録前の申請は令和9年1月29日まで。令和8年4月1日〜12月28日に登録した車は、登録後60日以内に申請できる",
+   "status": "受付中",
+   "deadline": "2027-01-29",
+   "useKind": "直接使える",
+   "use": "国の補助に上乗せして、電気タクシーや燃料電池タクシーを入れる費用を補えます。予算を超えた日に申請が重なると抽選になります。",
+   "steps": [],
+   "url": "https://www.city.amagasaki.hyogo.jp/kurashi/kankyo/hozen/1003762/1014292.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kobe-zev-shoyosha-fc-taxi-r8",
+   "name": "神戸市ゼロエミッション商用車普及促進補助金（燃料電池タクシー／2026年度）",
+   "org": "神戸市",
+   "level": "市町村",
+   "pref": "兵庫県",
+   "city": "神戸市",
+   "who": "神戸市内に事務所がある法人・個人事業主と、そのリース事業者（車の使用の本拠が神戸市内で、兵庫県の2026年度運送事業者向け補助の対象であること）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "燃料電池タクシー：1台100万円（同じ申請者は原則2台まで）",
+   "period": "事前申請の交付申請は令和9年2月15日まで。事後申請は令和9年3月5日まで（予算がなくなれば終了）",
+   "status": "受付中",
+   "deadline": "2027-02-15",
+   "useKind": "直接使える",
+   "use": "燃料電池タクシーを入れるときに、国の補助とあわせて使えます。電気バス・電気トラックの枠はすでに終わっていますが、燃料電池タクシーは受付中です。",
+   "steps": [],
+   "url": "https://www.city.kobe.lg.jp/a73498/business/kankyotaisaku/kotuukougai/jisedaicar_shoyosha.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "hyogo-zev-midori-fc-taxi-r8",
+   "name": "兵庫県 ゼロエミッション車普及促進補助事業（緑ナンバー：燃料電池タクシー／令和8年度）",
+   "org": "兵庫県",
+   "level": "都道府県",
+   "pref": "兵庫県",
+   "city": "",
+   "who": "燃料電池タクシーを入れる事業者に補助する市町（神戸市・尼崎市）。事業者は市に申請し、県へは申請しない",
+   "roles": [
+    "自治体"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "市町の補助額の2分の1（1台あたり上限50万円）",
+   "period": "確認中（県のページに受付期間の記載なし。申請の窓口は神戸市・尼崎市）",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "関連する",
+   "use": "神戸市・尼崎市の燃料電池タクシー補助を県が支える仕組みです。他の市町が同じ補助をつくるときの参考になります。",
+   "steps": [],
+   "url": "https://www.kankyo.pref.hyogo.lg.jp/jp/taiki/leg_238/leg_328",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "nagano-taxi-jigyo-shien-sogo",
+   "name": "長野県タクシー事業支援総合補助金",
+   "org": "長野県（窓口：一般社団法人長野県タクシー協会）",
+   "level": "都道府県",
+   "pref": "長野県",
+   "city": "",
+   "who": "長野県タクシー協会が行う事業に県が補助する。タクシー事業者は協会を通じて申し込む",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "バリアフリー",
+    "人材"
+   ],
+   "amount": "確認中",
+   "period": "確認中",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "UDタクシーを入れる費用や、新しい運転手の二種免許の費用、採用説明会や広告の費用を支援するメニューがあります。今年度の受付はタクシー協会に確かめる必要があります。",
+   "steps": [],
+   "url": "https://www.pref.nagano.lg.jp/kotsu/kurashi/kotsu/taxi/hojyokin.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "tokyo-zev-bulk-intro",
+   "name": "業務用ZEV大規模一括導入促進事業",
+   "org": "東京都（産業労働局）",
+   "level": "都道府県",
+   "pref": "東京都",
+   "city": "",
+   "who": "2030年度までのZEV導入計画を出せる都内の事業者。どれか1年度でEV・PHEV乗用車を5台以上入れる計画などが条件です。",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "受変電設備の改修：中小企業は3分の2（上限2,600万円）、大企業は2分の1（上限2,000万円）。施設計画の検討、給油所やリフトの撤去にも補助あり。太陽光・再エネ電力・充電器の一般開放をすると上乗せあり。",
+   "period": "2026年11月27日に相談窓口を開き、募集を始めました。事業期間は令和8〜12年度（予定）。締切は確認中。",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "営業所でEVタクシーをまとめて充電するための電気設備の工事に使えます。年5台以上EV化する計画があれば対象になります。",
+   "steps": [],
+   "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112503",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "tokyo-evcharger-business",
+   "name": "令和8年度 充電設備普及促進事業（事業者向け充電設備の導入補助）",
+   "org": "東京都（産業労働局・東京都環境公社）",
+   "level": "都道府県",
+   "pref": "東京都",
+   "city": "",
+   "who": "都内の事務所・工場・商業施設などに充電設備を置く法人・個人事業主・リース事業者など",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "設備費：急速・超急速は10分の10、普通充電は2分の1（機種ごとに上限あり）。工事費：急速は上限6.2万円/kWなど。国の補助を使う場合は、その残りを都が補助。",
+   "period": "令和8年6月26日〜令和9年3月31日。",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "直接使える",
+   "use": "営業所の駐車場にEVタクシー用の充電器を置く費用に使えます。急速充電器は費用のほぼ全額が補助の対象です。",
+   "steps": [],
+   "url": "https://www.evcharger-support.metro.tokyo.lg.jp/evcharger_subsidy/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "akishima-bukka-shien-r8",
+   "name": "昭島市物価高騰対応事業者支援給付金",
+   "org": "昭島市",
+   "level": "市町村",
+   "pref": "東京都",
+   "city": "昭島市",
+   "who": "市内に1年以上本店がある中小企業、または市内に1年以上住む個人事業主で、売上や経費の変化などの要件に合う事業者。業種の限定は書かれていません。",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "1事業者 一律10万円",
+   "period": "2026年12月1日〜2027年1月29日（消印有効）。先着順ではなく、経営状況の点数が高い順に支給。",
+   "status": "受付中",
+   "deadline": "2027-01-29",
+   "useKind": "関連する",
+   "use": "昭島市に本店があるタクシー会社なら、物価高の負担を軽くするために申し込める可能性があります。タクシーが対象かは市に確認が必要です。",
+   "steps": [],
+   "url": "https://www.city.akishima.lg.jp/bussiness/shokogyo/1013070.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kanagawa-ev-normal-charge-r8",
+   "name": "令和8年度神奈川県EV普通充電設備整備費補助金",
+   "org": "神奈川県",
+   "level": "都道府県",
+   "pref": "神奈川県",
+   "city": "",
+   "who": "県内に普通充電設備を置く法人・個人事業者・管理組合など。事業所は法人と運送事業などを営む個人事業者に限ります。",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "1基あたり上限15万円（充電用コンセントは経費の3分の1、上限10万円）。国の補助を引いた額が上限。",
+   "period": "2026年4月30日〜2026年12月28日17時。予算がなくなり次第終了（11月24日時点で予算の7割超）。",
+   "status": "受付中",
+   "deadline": "2026-12-28",
+   "useKind": "直接使える",
+   "use": "営業所の駐車場にEVタクシー用の普通充電器を置く費用に使えます。予算が残り少ないので急ぎます。",
+   "steps": [],
+   "url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/normal-charge_r8.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kanagawa-fcv-r8",
+   "name": "令和8年度神奈川県乗用FCV導入費補助金",
+   "org": "神奈川県",
+   "level": "都道府県",
+   "pref": "神奈川県",
+   "city": "",
+   "who": "県民、個人事業者、法人、これらに貸すリース事業者。車両総重量2.5トン以下の燃料電池自動車（FCV）が対象。",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "1台 上限100万円（国の補助を引いた額が上限）",
+   "period": "2026年4月30日〜2026年12月28日17時。予算がなくなり次第終了。事業開始の1か月以上前に申請が必要。",
+   "status": "受付中",
+   "deadline": "2026-12-28",
+   "useKind": "関連する",
+   "use": "燃料電池車（FCV）をタクシーに使う場合の購入費の一部に使える可能性があります。事業用車の扱いは県に確認が必要です。",
+   "steps": [],
+   "url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/fcv_r8.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "chiba-sme-nextgen-equipment-r8",
+   "name": "令和8年度千葉県中小事業者等次世代自動車用設備補助金【中小事業者等向け】",
+   "org": "千葉県",
+   "level": "都道府県",
+   "pref": "千葉県",
+   "city": "",
+   "who": "県内で事業をする中小事業者など（設備を貸すリース事業者を含む）。設備を置く事業所に太陽光発電の併設が必要（ソーラーカーポートを除く）。",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "充電設備・蓄電池・V2Hなど：経費の10分の1、1設備 上限50万円。ソーラーカーポート：6分の1、上限50万円。外部給電できるEV・PHEV：容量1kWhあたり1万円（ソーラーカーポートと一緒の場合だけ）。",
+   "period": "設備：2026年5月1日〜2026年12月24日。車両：2026年5月1日〜2027年3月5日。予算がなくなり次第終了。工事・発注の前に申請が必要。",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-24",
+   "useKind": "直接使える",
+   "use": "太陽光がある営業所に、EVタクシー用の充電器や蓄電池を置く費用に使えます。",
+   "steps": [],
+   "url": "https://www.pref.chiba.lg.jp/ontai/hojo/infra-hojo-index.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "nihonmatsu-nishu-menkyo-r8",
+   "name": "二本松市第二種免許取得等支援事業費補助金（令和8年度）",
+   "org": "二本松市",
+   "level": "市町村",
+   "pref": "福島県",
+   "city": "二本松市",
+   "who": "市内に本社か営業所があるタクシー事業者と乗合バス事業者",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "タクシー事業者は従業員1人につき上限10万円（バスは20万円）。1人1回まで。",
+   "period": "その年度の4月1日〜2月末日に払った費用が対象。申請は2月末日まで。",
+   "status": "受付中",
+   "deadline": "2027-02-28",
+   "useKind": "直接使える",
+   "use": "新しい乗務員の二種免許の教習費や、二種免許を持つ人を雇うときの就職支度金に使えます。",
+   "steps": [],
+   "url": "https://www.city.nihonmatsu.lg.jp/data/doc/1779349416_doc_149_0.pdf",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "yokohama-odekake-kotsu",
+   "name": "横浜市みんなのおでかけ交通事業（横浜市地域公共交通導入支援補助金）",
+   "org": "横浜市",
+   "level": "市町村",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "who": "地域の交通をよくしたい地域団体や協議会など。協議会には運行事業者や民間の提案者も入れます。",
+   "roles": [
+    "タクシー会社",
+    "その他"
+   ],
+   "fields": [
+    "配車・DX"
+   ],
+   "amount": "本格運行の赤字補てん：運行経費の50%かつ1地区 年600万円まで。車両費：ワゴン型600万円まで。デマンド型の予約・配車システム：年520万円まで など。",
+   "period": "確認中（運行開始前に事業計画の承認申請が必要）",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "関連する",
+   "use": "地域と組んでデマンド型の乗合タクシーを走らせるとき、運行事業者として運行費や配車システム費の補助を受けられる可能性があります。",
+   "steps": [],
+   "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kotsu/chiikikokyo/huyasu/aratanaseido.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "national-digital-ai-hojo-2026",
+   "name": "デジタル化・AI導入補助金2026（旧IT導入補助金）通常枠など",
+   "org": "中小企業庁・中小企業基盤整備機構",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "中小企業・小規模事業者等（くわしい条件は公募要領で確認）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "配車・DX",
+    "キャッシュレス",
+    "経営支援"
+   ],
+   "amount": "補助率1/2以内（最低賃金の条件を満たすと2/3以内）。通常枠は5万円以上450万円以下",
+   "period": "2026年3月30日から受付。最後の締切は2027年1月7日17時",
+   "status": "受付中",
+   "deadline": "2027-01-07",
+   "useKind": "直接使える",
+   "use": "配車・運行管理・会計などのソフトを入れる費用に使えます。スマートレジ・POSレジの類型は2027年1月から別の日程です。",
+   "steps": [],
+   "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "national-jizokuka-ippan-20",
+   "name": "小規模事業者持続化補助金（一般型 通常枠 第20回・創業型 第4回）",
+   "org": "中小企業庁（商工会・商工会議所）",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "小規模事業者",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "一般型 通常枠は補助率2/3、上限は最大250万円（ミラサポplusの表示）。創業型は確認中",
+   "period": "2026年11月5日から12月15日17時まで。事業支援計画書（様式4）の発行受付は12月4日で終了",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-15",
+   "useKind": "準備に使える",
+   "use": "小さなタクシー会社が、チラシやホームページなどで新しいお客さまを集める費用に使えます。様式4の受付が終わったので、今回は間に合わない可能性が高く、次回の準備に使います。",
+   "steps": [],
+   "url": "https://r6.jizokukahojokin.info/",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "national-shinjigyou-monodukuri-2",
+   "name": "新事業進出・ものづくり商業サービス補助金（第2回公募）",
+   "org": "中小企業庁・中小企業基盤整備機構",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "中小企業等",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援",
+    "配車・DX"
+   ],
+   "amount": "革新的新製品・サービス枠：補助率1/2（条件で2/3）、上限2,500万円（賃上げ特例で3,500万円）。新事業進出枠・グローバル枠：上限7,000万円（賃上げ特例で9,000万円）。上限は従業員数で変わる",
+   "period": "公募開始2026年11月2日。申請受付は11月30日15時から12月25日15時まで",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-25",
+   "useKind": "準備に使える",
+   "use": "新しい事業を始めるときの設備やシステムの費用に使えます。たとえば新しい移動サービスを始めるときの投資に使えるか、公募要領で確かめます。",
+   "steps": [],
+   "url": "https://shinjigyou-monodukuri.smrj.go.jp/",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "munakata-untenshi-koyo-hojo",
+   "name": "宗像市地域公共交通運転士確保事業補助金（雇用支援）",
+   "org": "宗像市",
+   "level": "市町村",
+   "pref": "福岡県",
+   "city": "宗像市",
+   "who": "市内に事業所があるタクシー事業者と、市の委託でバスを運行する事業者。令和8年1月1日以降に宗像市民を運転士として新しく雇った場合。市税の滞納がないこと。",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "1人あたり。期間の定めのない雇用：二種免許あり10万円、一種免許5万円。それ以外の雇用：二種免許あり5万円、一種免許2万5千円。",
+   "period": "2026年7月1日から2027年3月31日まで。予算がなくなると終わる場合あり。",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "直接使える",
+   "use": "宗像市民を運転士として雇うと、1人ごとに補助が出ます。採用の費用をおさえ、求人の魅力を上げるのに使えます。",
+   "steps": [],
+   "url": "https://www.city.munakata.lg.jp/kiji0039960/index.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "munakata-jigyosha-nishu-menkyo-hojo",
+   "name": "宗像市事業者向け第二種運転免許取得支援補助金",
+   "org": "宗像市",
+   "level": "市町村",
+   "pref": "福岡県",
+   "city": "宗像市",
+   "who": "従業員などの二種免許の費用を負担した、市内に事業所があるタクシー事業者など（市関係交通事業者）。令和8年1月1日以降に教習所に入った人が対象。市税の滞納がないこと。",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "費用の2分の1。1人あたり上限：大型二種40万円、中型二種30万円、普通二種20万円、公共ライドシェア運転士の普通二種30万円。",
+   "period": "2026年7月1日から2027年3月31日まで。教習所に入る前に申請が必要。予算がなくなると終わる場合あり。",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "直接使える",
+   "use": "新しい乗務員の二種免許の費用を半分まで補助してもらえます。未経験者を採用して育てるときに使えます。",
+   "steps": [],
+   "url": "https://www.city.munakata.lg.jp/kiji0039960/index.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "shimane-nishu-menkyo-shien",
+   "name": "島根県 二種免許取得支援事業費補助金",
+   "org": "島根県",
+   "level": "都道府県",
+   "pref": "島根県",
+   "city": "",
+   "who": "県内に本社か営業所があるバス事業者など。タクシー事業者は、市町村の交通空白地有償運送の運行を受託している場合だけ対象。",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "補助率2分の1。1人あたり上限25万円（対象経費の上限100万円）。",
+   "period": "随時募集。締切の記載なし。",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "市町村の交通空白地の運行を受けているタクシー会社は、乗務員の二種免許の費用を補助してもらえます。",
+   "steps": [],
+   "url": "https://www.pref.shimane.lg.jp/admin/region/access/bus/2syu.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "shimane-untenshu-fukuri-kousei",
+   "name": "島根県 運転手の福利厚生改善緊急支援事業費補助金",
+   "org": "島根県",
+   "level": "都道府県",
+   "pref": "島根県",
+   "city": "",
+   "who": "県内に本社か営業所があるバス事業者など。タクシー事業者は、市町村の交通空白地有償運送の運行を受託している場合だけ対象。令和7年4月1日から令和10年3月31日までに雇った運転手が対象。",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "運転手1人あたり月額。雇用後24か月目まで3万円、25〜48か月目2万円、49〜72か月目1万円。",
+   "period": "随時募集。運転手に支給する前に交付申請が必要。",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "新しく雇った運転手の家賃などの手当てを、県の補助で出せます。人の定着に使えます。",
+   "steps": [],
+   "url": "https://www.pref.shimane.lg.jp/admin/region/access/bus/fukuri.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "shimane-saiyo-katsudo-shien",
+   "name": "島根県 採用活動支援事業費補助金",
+   "org": "島根県",
+   "level": "都道府県",
+   "pref": "島根県",
+   "city": "",
+   "who": "県内に本社か営業所があるバス事業者など。タクシー事業者は、市町村の交通空白地有償運送の運行を受託している場合だけ対象。",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "補助率4分の1。上限25万円（対象経費の上限100万円）。",
+   "period": "随時募集。令和8年4月1日以降の採用活動が対象。始める前に申請が必要。",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "求人広告や説明会など、運転手を集める活動の費用の一部を補助してもらえます。",
+   "steps": [],
+   "url": "https://www.pref.shimane.lg.jp/admin/region/access/bus/saiyo.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "okayama-city-ud-taxi",
+   "name": "岡山市ユニバーサルデザインタクシー導入促進補助金",
+   "org": "岡山市",
+   "level": "市町村",
+   "pref": "岡山県",
+   "city": "岡山市",
+   "who": "岡山市内に営業所があり、市内を営業区域とするタクシー事業者。その事業者に車を貸す事業者も対象。",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "バリアフリー"
+   ],
+   "amount": "UDタクシー1台あたり上限30万円。",
+   "period": "受付期間の記載なし。毎年度3月末までに申請・導入・実績報告を終える必要あり。予算がなくなると終わる。",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "関連する",
+   "use": "UDタクシーを買うときの補助です。他の地域の制度づくりの参考になります。",
+   "steps": [],
+   "url": "https://www.city.okayama.jp/0000044066.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "nagasaki-chinage-kinkyu-shienkin",
+   "name": "長崎県 中小・小規模事業者賃上げ緊急支援金",
+   "org": "長崎県",
+   "level": "都道府県",
+   "pref": "長崎県",
+   "city": "",
+   "who": "県内に事業所があり、雇用保険の被保険者を1人以上雇う中小・小規模事業者（業種の限定なし）。",
+   "roles": [
+    "タクシー会社",
+    "バス会社",
+    "その他"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "1事業者につき一律15万円（1回だけ）。",
+   "period": "2026年6月1日から2027年1月29日まで（予定。期限が1か月延長された）。予算の上限に達すると期間内でも受付終了。",
+   "status": "受付中",
+   "deadline": "2027-01-29",
+   "useKind": "直接使える",
+   "use": "長崎県内のタクシー会社は、最低賃金の引き上げの負担を軽くするお金として受け取れます。",
+   "steps": [],
+   "url": "https://nagasaki-chinage-shien.jp/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "mlit-jikoboushi-unkokanri-r8",
+   "name": "事故防止対策支援推進事業（運行管理の高度化・過労運転防止・健康起因事故防止）令和8年度",
+   "org": "国土交通省（窓口：令和8年度被害者保護増進等事業費補助金事務局）",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "タクシー事業者を含む自動車運送事業者",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "経営支援",
+    "人材"
+   ],
+   "amount": "運行管理の高度化（デジタル式運行記録計など。映像記録型ドライブレコーダーは貨物のみ）：補助率3分の1、1事業者80万円まで（一部機器は120万円）。過労運転防止の機器（IT点呼・遠隔点呼・自動点呼の機器など）：補助率2分の1、1事業者80万円まで。健康起因事故防止のスクリーニング検査：補助率2分の1、1事業者50万円まで",
+   "period": "2026年7月31日10時〜2027年1月29日17時の予定だったが、2026年10月22日に申請額が予算上限に達し受付終了",
+   "status": "終了（次回の参考）",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "タクシー会社が、遠隔点呼・自動点呼の機器やデジタル式運行記録計を入れるとき、または乗務員の睡眠時無呼吸症候群などの検査を受けさせるときに費用の一部を補助してもらえます。2026年4月1日以降に導入・実施したものが対象です。",
+   "steps": [
+    "国が選んだ対象機器かを確認する",
+    "機器を導入する・検査を受ける（2026年4月1日以降）",
+    "事務局の申請ポータルサイトから申請する（運輸支局では受け付けない）"
+   ],
+   "url": "https://www.mlit.go.jp/report/press/jidosha02_hh_000765.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "mlit-asv-donyu-r8",
+   "name": "事故防止対策支援推進事業（先進安全自動車（ASV）の導入に対する支援）令和8年度",
+   "org": "国土交通省（窓口：公益財団法人日本自動車輸送技術協会）",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "中小企業のタクシー事業者を含む自動車運送事業者、その事業者に車両を貸すリース事業者",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "タクシーで対象になる装置：車間距離制御装置＋車線維持支援制御装置、ドライバー異常時対応システム、先進ライト、アルコール・インターロックは1台10万円まで。事故自動緊急通報システムは5万円まで（後付けは3万円まで）。道路標識注意喚起装置は3万円まで。タクシー1台あたり合計15万円まで",
+   "period": "2026年6月30日9時〜2027年1月29日17時（申請額が予算に達したら期間中でも終了）",
+   "status": "受付中",
+   "deadline": "2027-01-29",
+   "useKind": "直接使える",
+   "use": "タクシー会社が、ドライバー異常時対応システムなどの安全装置が付いた新車を入れるときに、1台15万円まで補助してもらえます。2026年4月1日〜2027年1月29日に新車登録した車両が対象です。",
+   "steps": [
+    "対象の安全装置が付いた車両かを確認する",
+    "新車を登録する（2026年4月1日〜2027年1月29日）",
+    "日本自動車輸送技術協会の申請ポータルサイトから申請する（運輸支局では受け付けない）"
+   ],
+   "url": "https://www.mlit.go.jp/report/press/jidosha07_hh_000567.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "chusho-shoryoku-catalog",
+   "name": "中小企業省力化投資補助金（カタログ注文型）",
+   "org": "中小企業庁・中小企業基盤整備機構",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "中小企業・小規模事業者など（タクシー会社を含む運輸業も対象）",
+   "roles": [
+    "タクシー会社",
+    "バス会社",
+    "その他"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "最大1,500万円（補助率2分の1以内。従業員数によって上限が変わる。大幅な賃上げをすると上限が上がる）",
+   "period": "随時受付中",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "タクシー会社が、国のカタログに載っている人手を減らす製品（運輸業向けの入出金機など）を買うときに、販売店と一緒に申請して半分まで補助してもらえます。",
+   "steps": [
+    "GビズIDプライムを取る",
+    "カタログから自社に合う製品を選ぶ",
+    "販売店と一緒に申請する"
+   ],
+   "url": "https://shoryokuka.smrj.go.jp/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "env-green-slow-mobility-r8-3",
+   "name": "令和8年度グリーンスローモビリティ等導入促進事業（三次公募）",
+   "org": "環境省（窓口：一般社団法人地域循環共生社会連携協会）",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "地域でグリーンスローモビリティなどの電動車の移動サービスを導入する者（自治体・交通事業者などの詳しい対象は公募要領で確認中）",
+   "roles": [
+    "自治体",
+    "タクシー会社"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "確認中",
+   "period": "2026年10月27日〜2026年12月23日正午",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-23",
+   "useKind": "直接使える",
+   "use": "市やタクシー会社が、時速20km未満で走る小さな電動車（グリーンスローモビリティ）などを使った地域の移動サービスを始めるときに、車両や充電設備の費用の一部を補助してもらえます。",
+   "steps": [
+    "公募要領で対象者・対象車両・補助率を確認する",
+    "事業計画をつくる",
+    "執行団体に12月23日正午までに申請する"
+   ],
+   "url": "https://www.env.go.jp/press/press_05761.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "toyama-taxi-lpg-keigen-r8",
+   "name": "富山県タクシーLPガス料金負担軽減事業費補助金（令和8年7月〜9月分）",
+   "org": "富山県",
+   "level": "都道府県",
+   "pref": "富山県",
+   "city": "",
+   "who": "富山県内を営業区域として富山運輸支局に届け出ているタクシー事業者（福祉輸送事業限定を含む）。令和8年7月1日から申請日まで事業を続けており、今後も続ける予定の者",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "車両1台あたり定額：7月分3,000円、8月分2,600円、9月分2,500円",
+   "period": "対象期間：令和8年7月〜9月分。申請期限：令和8年12月18日（金）（郵送は当日消印有効）",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-18",
+   "useKind": "直接使える",
+   "use": "LPガス代の値上がり分を、タクシー1台ごとに月単位の定額で補う県の補助金です。燃料費の負担を減らし、運行を続けるための資金に充てられます。",
+   "steps": [
+    "県のページから申請様式をダウンロードし、記入する",
+    "添付書類をそろえる",
+    "富山県タクシー協会または富山県個人タクシー協同組合の会員は所属先に、それ以外は富山県交通戦略企画課 地域交通担当に、電子メールか郵送で提出する（12月18日まで）"
+   ],
+   "url": "https://www.pref.toyama.jp/8000/kendodukuri/koukyou/koukyoukoutsuu/kj00040817.html",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "shisui-kokyokotsu-bukkadaka-r8",
+   "name": "酒々井町公共交通事業者物価高騰対策支援事業補助金",
+   "org": "酒々井町",
+   "level": "市町村",
+   "pref": "千葉県",
+   "city": "酒々井町",
+   "who": "町内に本社または営業所を置くタクシー事業者（千葉県タクシー協会に加盟している者）および町内のバス事業者",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "町内の営業所等に配置する事業用車両（旅客を運送している車両）1台あたり3万円。1交付対象者あたり上限50万円",
+   "period": "令和9年2月26日（金）までに申請",
+   "status": "受付中",
+   "deadline": "2027-02-26",
+   "useKind": "直接使える",
+   "use": "燃料などの値上がりの中で運行を続けるバス・タクシー事業者に、車両の台数に応じて町が支援金を出す制度です。運行を続けるための資金に充てられます。",
+   "steps": [
+    "町のページから交付要綱・申請書（第1号様式）・誓約書兼同意書（第2号様式）をダウンロードする",
+    "必要書類をそろえて、町の企画財政課 企画・地方創生推進室へ提出する（令和9年2月26日まで）",
+    "交付決定後、請求書（第4号様式）を提出する"
+   ],
+   "url": "https://www.town.shisui.chiba.jp/docs/2026071000013/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "tokyo-kanko-adviser-shien-r8",
+   "name": "アドバイザーを活用した観光関連事業者支援事業（令和8年度）",
+   "org": "東京都・公益財団法人東京観光財団",
+   "level": "都道府県",
+   "pref": "東京都",
+   "city": "",
+   "who": "都内の観光関連事業者（観光バス・タクシー事業者等。一般乗用旅客自動車運送事業者は補助対象者として明記）",
+   "roles": [
+    "タクシー会社",
+    "バス会社",
+    "その他"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "補助対象経費の3分の2以内、1事業者あたり上限200万円（広告宣伝費とコンサルタント経費は上限100万円）",
+   "period": "令和8年4月1日〜令和9年3月31日（郵送は消印有効、電子申請はjGrantsで3月31日到達分まで）。予算額に達した時点で終了",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "直接使える",
+   "use": "東京観光産業アドバイザーなどの専門家の助言を受けて行う、経営改善・新サービス開発・経営戦略の見直しの費用を補助します。たとえば観光客向けの新しいタクシーサービスづくりや、それに伴う広告・コンサルの費用に使えます。",
+   "steps": [
+    "東京観光産業アドバイザー等の専門家から助言を受ける（令和8年4月1日以降のもの）",
+    "交付申請書・補助事業計画書・経費明細表・支援証明書をそろえる",
+    "郵送またはjGrants（GビズIDプライムが必要。発行に2〜3週間）で東京観光財団に申請する"
+   ],
+   "url": "https://www.tcvb.or.jp/jp/project/infra/adviser/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "nagano-chuto-bukka-chusho-shienkin",
+   "name": "中東情勢物価高騰対応中小企業等特別支援金",
+   "org": "長野県（産業労働部 経営・創業支援課）",
+   "level": "都道府県",
+   "pref": "長野県",
+   "city": "",
+   "who": "県内に本店（個人は住所）がある中小企業・小規模事業者等（みなし大企業を除く）。認定経営革新等支援機関の支援を受けて「物価高騰対応に係る経営課題対応計画書」を作り、令和8年3月〜9月の連続3か月の売上高が前年同期比8%以上減少、または収益性が5ポイント以上低下した者。主たる業種が「農業、林業」「医療、福祉」の者は対象外（タクシー業の扱いは事務局で確認が必要）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "直近事業年度決算書の仕入高×6.5%×1/2（千円未満切捨て）、上限20万円",
+   "period": "令和8年11月30日（月）〜令和9年2月12日（金）※申請状況により期間内でも受付終了の場合あり",
+   "status": "受付中",
+   "deadline": "2027-02-12",
+   "useKind": "直接使える",
+   "use": "燃料などの物価高騰で売上や収益が落ちた県内のタクシー会社が、仕入高に応じた支援金（最大20万円）を受け取れます。申請前に商工会議所・商工会などの認定支援機関と計画書を作る必要があります。",
+   "steps": [
+    "売上高（令和8年3月〜9月の連続3か月）または収益性の低下が要件を満たすか確認する",
+    "認定経営革新等支援機関（商工会議所・商工会・金融機関など）に相談し「物価高騰対応に係る経営課題対応計画書」（様式第2号）を作る",
+    "タクシー業が対象業種に入るか事務局（050-5444-2908）に確認する",
+    "専用サイト（ https://nagano-chutojousei.com ）から電子申請する（期限：令和9年2月12日）"
+   ],
+   "url": "https://www.pref.nagano.lg.jp/keieishien/happyou/1130press.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "chikugo-taxi-nenryo-koutou-r8",
+   "name": "筑後市観光バス・タクシー・自動車運転代行事業者燃料高騰対策支援金",
+   "org": "筑後市",
+   "level": "市町村",
+   "pref": "福岡県",
+   "city": "筑後市",
+   "who": "令和8年1月1日時点で筑後市内に本社または事業所があり、申請日時点で営業しているタクシー事業者（観光バス事業者・自動車運転代行業者も対象）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "タクシー事業者は対象車両1台あたり3万円（観光バス1台5万円、運転代行1台2万円）",
+   "period": "令和8年10月15日～令和8年12月31日（消印有効）",
+   "status": "受付中",
+   "deadline": "2026-12-31",
+   "useKind": "直接使える",
+   "use": "燃料高騰の負担を和らげるため、市内のタクシー車両の台数に応じて支援金が受け取れます。使い道の指定はありません。",
+   "steps": [
+    "筑後市の公募ページから要綱・様式をダウンロードする",
+    "車検証の写しなど必要書類をそろえる",
+    "12月31日消印有効で郵送するか、市役所の担当課（9時～16時30分）へ持参する"
+   ],
+   "url": "https://www.city.chikugo.lg.jp/kurashi/_24191/_30805/_32157.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kama-ryokaku-jigyo-keizoku-shienkin-r8",
+   "name": "嘉麻市旅客自動車運送事業継続支援金（令和8年度）",
+   "org": "嘉麻市",
+   "level": "市町村",
+   "pref": "福岡県",
+   "city": "嘉麻市",
+   "who": "嘉麻市内に本店または営業所等がある法人・個人のタクシー事業者（乗合バス・貸切バス事業者も対象）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "タクシー事業者は1事業者あたり基本額25万円＋車両1台あたり6万円（令和8年9月1日時点で市内に使用の本拠がある事業用車両で、車検有効期間の満了日が申請日以降のもの）",
+   "period": "令和8年9月1日～令和9年3月31日（郵送は必着）",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "直接使える",
+   "use": "燃料費・人件費の高騰の負担を和らげるため、事業者ごとの基本額と車両台数に応じた加算額を受け取れます。使い道の指定はありません。",
+   "steps": [
+    "嘉麻市の公式ページから交付申請書（様式第1号）と記入例をダウンロードする",
+    "対象車両の車検証記録事項の写しなど必要書類をそろえる",
+    "令和9年3月31日までに市役所交通政策課へ郵送または持参する"
+   ],
+   "url": "https://www.city.kama.lg.jp/soshiki/41/36243.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kagoshima-city-untensha-shushoku-shoreikin",
+   "name": "鹿児島市路線バス・タクシー運転者就職奨励金",
+   "org": "鹿児島市",
+   "level": "市町村",
+   "pref": "鹿児島県",
+   "city": "鹿児島市",
+   "who": "令和8年4月以降に、鹿児島市内を営業区域とする事業者に路線バスまたはタクシーの運転者として採用された人（採用日時点で70歳未満など条件あり。支給先は運転者本人）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "採用時10万円＋採用1年後10万円（運転者本人に支給、各1回限り）",
+   "period": "採用時分は勤務開始日が属する年度の年度末まで、1年後分は勤務開始から1年が経過した日が属する年度の年度末まで",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "準備に使える",
+   "use": "お金は運転者本人に支給されるため、タクシー会社は求人で「入社すると市から最大20万円」と打ち出して採用を後押しできます。会社向けの第二種免許取得支援補助金と組み合わせて使えます。",
+   "steps": [
+    "求人票・募集広告で奨励金の対象になることを案内する",
+    "採用した運転者に申請方法を伝え、必要書類（雇用証明など）の準備を手伝う",
+    "令和8年8月1日以降の採用者はドライバーバンクかごしまへの登録が必要なので確認する"
+   ],
+   "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/kotuseisaku/rosenbus-taxi-untensha/shushokushoreikin.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "musashino-kotsu-unko-keizoku-shienkin-r8",
+   "name": "令和8年度 武蔵野市公共交通事業者運行継続支援金",
+   "org": "武蔵野市（地域交通課）",
+   "level": "市町村",
+   "pref": "東京都",
+   "city": "武蔵野市",
+   "who": "道路運送法第4条第1項の許可を受けたタクシー事業者（福祉輸送事業のみの事業者を除く）と乗合バス事業者。",
+   "roles": [
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "タクシー法人：30万円＋2万円×車両数（上限100万円）。個人タクシー：5万円。車両数は令和8年4月1日に市内の本店・支店・営業所に配置し、申請日に運行を続けている車両。",
+   "period": "令和8年8月3日～令和8年12月25日（郵送は当日消印有効）",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-12-25",
+   "useKind": "直接使える",
+   "use": "市内に営業所を置くタクシー会社は、車両数に応じた支援金を受け取り、燃料費や人件費の上昇分の穴埋めに使えます。",
+   "steps": [
+    "市のページから申請書兼請求書と誓約書兼同意書を取る",
+    "事業許可証の写しと対象車両の車検証の写しをそろえる",
+    "12月25日の消印までに地域交通課へ郵送する（窓口持参も可）",
+    "交付決定のあと、約3週間～1か月で入金"
+   ],
+   "url": "https://www.city.musashino.lg.jp/kurashi_tetsuzuki/shigoto_sangyo/jigyosha/1040997.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "misawa-ud-taxi-r8",
+   "name": "令和8年度 三沢市ユニバーサルデザインタクシー導入事業費補助金",
+   "org": "三沢市（政策部 政策調整課）",
+   "level": "市町村",
+   "pref": "青森県",
+   "city": "三沢市",
+   "who": "三沢市内に本社または営業所を置くタクシー事業者等で、研修を受けた乗務員をUDタクシー1台につき2名以上配置しているもの。",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "バリアフリー"
+   ],
+   "amount": "車両1台あたり30万円（UDタクシーと福祉タクシーの車両本体購入費、またはその年度のリース料が対象）",
+   "period": "令和8年6月11日～令和8年11月30日（令和8年度分は受付終了）",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-11-30",
+   "useKind": "直接使える",
+   "use": "市内でUDタクシーや福祉タクシーを入れるとき、1台30万円の補助を受けられます。次の年度も同じ時期に募集があるかを確認して準備できます。",
+   "steps": [
+    "導入するUDタクシー・福祉タクシーの車種を決める",
+    "ユニバーサルドライバー研修などを受けた乗務員を1台2名以上そろえる",
+    "市の様式で申請書を作り、メール・郵送・持参で出す",
+    "年度中に全乗務員が実車研修を2回以上受ける"
+   ],
+   "url": "https://www.city.misawa.lg.jp/index.cfm/12,52295,58,540,html",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "mlit-chiiki-kokyokotsu-r9-gaisan",
+   "name": "令和9年度 地域公共交通確保維持改善事業等（概算要求）",
+   "org": "国土交通省",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "地方公共団体（都道府県・市町村）、協議会、バス・タクシー等の交通事業者（個別メニューごとに確認中）。",
+   "roles": [
+    "自治体",
+    "タクシー会社",
+    "バス会社"
+   ],
+   "fields": [
+    "自動運転",
+    "EV・充電",
+    "配車・DX"
+   ],
+   "amount": "概算要求額：合計765億円（通常枠270億円・前年度比1.31倍、投資枠495億円）。個別メニューの補助率・上限は確認中。",
+   "period": "令和9年度予算として要求中（公募時期は確認中）",
+   "status": "来年度の見込み",
+   "deadline": "",
+   "useKind": "準備に使える",
+   "use": "自動運転の社会実装、EV・自動運転などの先進車両の導入、地域交通DX、バス・タクシー・公共ライドシェアの車両や運転者を地域で共同化する事業が要求に入っています。市と組んで来年度の応募計画を先に作れます。",
+   "steps": [
+    "国交省の要求資料で自分たちに合うメニューを確かめる",
+    "市の交通担当と来年度の事業案を話し合う",
+    "予算が決まったら公募要領を確認する",
+    "運輸局と事前協議をして応募する"
+   ],
+   "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/002025741.pdf",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kagoshima-city-unko-iji-shien-r8",
+   "name": "鹿児島市路線バス等運行維持支援補助金（タクシー事業者・令和8年度）",
+   "org": "鹿児島市",
+   "level": "市町村",
+   "pref": "鹿児島県",
+   "city": "鹿児島市",
+   "who": "鹿児島市内に九州運輸局に登録された営業所があり、事業を続ける意思があるタクシー事業者（福祉輸送事業限定を除く）。",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "車両1台につき1万5千円（申請日時点で市内営業所に配置している一般車両。特殊車両は除く）",
+   "period": "令和8年10月1日〜令和8年12月31日（消印有効）",
+   "status": "受付中",
+   "deadline": "2026-12-31",
+   "useKind": "直接使える",
+   "use": "物価高騰で増えた運行コストの穴埋めに使える支援金。車両台数に応じて定額でもらえるので、申請の手間が小さい。",
+   "steps": [
+    "市内営業所の配置車両数を確認する",
+    "申請書・誓約書・車両数内訳書を用意する",
+    "許可証の写しや車検証（または県タクシー協会の証明書）を添える",
+    "12月31日消印までに市交通政策課へ郵送する"
+   ],
+   "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/kotuseisaku/unnkouizisiennkinnr8.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "yanagawa-ganbaru-unso-shienkin-r8",
+   "name": "柳川市がんばる運送事業者支援金（令和8年度）",
+   "org": "柳川市",
+   "level": "市町村",
+   "pref": "福岡県",
+   "city": "柳川市",
+   "who": "柳川市内に本社・支社・営業所があるタクシー（福祉タクシー・介護タクシーを含む）、貨物、貸切バス、運転代行の中小事業者。",
+   "roles": [
+    "タクシー会社",
+    "バス会社",
+    "その他"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "対象車両1台につき2万円（1事業者1回のみ。緑・黒ナンバーで、車検証の使用の本拠が柳川市内の自己所有またはリース車両）",
+   "period": "令和8年9月1日〜令和8年12月28日（消印有効）",
+   "status": "受付中",
+   "deadline": "2026-12-28",
+   "useKind": "直接使える",
+   "use": "燃料高騰への支援金で、タクシー車両の台数分を定額で受け取れる。柳川市内に車両の使用の本拠がある会社が対象。",
+   "steps": [
+    "車検証で使用の本拠が柳川市内の車両を数える",
+    "様式第1号（申請書兼請求書）と様式第2号（許可・営業所・車両一覧）を作る",
+    "12月28日消印までに市商工・ブランド振興課へ郵送する"
+   ],
+   "url": "https://www.city.yanagawa.fukuoka.jp/sangyo/shokoshinko/yushi-josei/7988.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "tokushima-chiiki-kotsu-keizoku-ouen-taxi-r8",
+   "name": "徳島県地域公共交通事業継続応援支援金（タクシー事業者向け・令和8年度）",
+   "org": "徳島県",
+   "level": "都道府県",
+   "pref": "徳島県",
+   "city": "",
+   "who": "徳島県内に本社・支店・営業所があり、経費削減・収益向上・人材確保などに取り組むタクシー事業者（法人・個人。福祉・介護タクシーは除く）。",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "タクシー車両1台あたり2万円",
+   "period": "令和8年8月20日〜令和8年11月19日（必着）",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-11-19",
+   "useKind": "関連する",
+   "use": "燃料・物価高騰への定額の支援金。今回は終了したが、同じ形の支援が次に出たときの参考になる。",
+   "steps": [
+    "次回の募集を県交通政策課・県タクシー協会の案内で確認する",
+    "申請時点で保有する営業車両の台数を確認する",
+    "会員はタクシー協会経由、非会員は県へメールか郵送で申請する"
+   ],
+   "url": "https://www.pref.tokushima.lg.jp/jigyoshanokata/kendozukuri/doro/7315452/",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "shimonoseki-kokyokotsu-jigyo-keizoku-shienkin-r8",
+   "name": "下関市公共交通事業者事業継続支援金（タクシー・夜間運行支援）",
+   "org": "下関市",
+   "level": "市町村",
+   "pref": "山口県",
+   "city": "下関市",
+   "who": "下関市内に事業所と営業区域があるタクシー事業者（福祉輸送事業限定を除く）。夜間運行支援は24時間運行を続ける法人タクシーまたは個人タクシー組合等。",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "法人タクシー：令和7年4月1日から運行を続ける車両1台あたり12万円。個人タクシー：1者7万円。夜間運行支援：40万円（令和8年3月に夜間運行を月15回以上行い、今後も続ける事業者）",
+   "period": "申請期限 令和8年5月29日",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-05-29",
+   "useKind": "関連する",
+   "use": "車両1台12万円と金額が大きく、夜間の運行を続ける会社への上乗せもある。夜間の足を守る取り組みを市に提案するときの参考になる。",
+   "steps": [
+    "次回の募集を市公共交通政策室の案内で確認する",
+    "車両台数と夜間運行の実績（配車記録など）をそろえる",
+    "申請書兼請求書・誓約書・市税の滞納がない証明書を提出する"
+   ],
+   "url": "https://www.city.shimonoseki.lg.jp/soshiki/73/129055.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "mimasaka-taxi-nenyu-bukka-shienkin-r8",
+   "name": "美作市タクシー事業者等燃油価格物価高騰対策支援金",
+   "org": "美作市",
+   "level": "市町村",
+   "pref": "岡山県",
+   "city": "美作市",
+   "who": "令和8年4月1日時点で、美作市内の営業所に実働車両があり、市に登録した車両を持ち、事業を続ける意思があり、市税の滞納がないタクシー事業者等。",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "対象車両1台につき3万円",
+   "period": "確認中（交付要綱は令和8年3月26日告示）",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "燃料・物価高騰で増えた費用を補う支援金。車両台数に応じた定額なので、対象の会社は早めに市へ確認するとよい。",
+   "steps": [
+    "市総合政策課に受付期間を問い合わせる",
+    "許可証の写しと車検証（電子車検証は記録事項）の写しを用意する",
+    "振込先口座の通帳の写しを添えて申請する"
+   ],
+   "url": "https://www.city.mimasaka.lg.jp/section/reiki/reiki_honbun/r140RG00001760.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "gifu-koukyoukoutsuu-dx-suishin",
+   "name": "岐阜県地域公共交通DX推進事業費補助金（自動運転移動サービス導入事業ほか）",
+   "org": "岐阜県",
+   "level": "都道府県",
+   "pref": "岐阜県",
+   "city": "",
+   "who": "岐阜県内の市町村",
+   "roles": [
+    "自治体"
+   ],
+   "fields": [
+    "自動運転",
+    "配車DX"
+   ],
+   "amount": "調査・研究、MaaS導入、AIオンデマンド交通導入：補助率1/2、上限200万円。自動運転移動サービス導入事業：令和8年度予算資料では「国庫補助対象事業費から国庫補助金額を除いた額の1/2以内、上限700万円」（交付要綱〔令和7年6月27日改正〕では「国の採択事業費の1/10、上限700万円」）。令和8年度予算の事業費は5,000万円（うち自動運転4,200万円）",
+   "period": "令和8年度の受付期間は確認中（提出期限は知事が別に定めると要綱に記載）。自動運転のメニューは令和8年度までの予定",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "市町村が行う新しい移動サービスの調査・実証に使える。自動運転の場合は、国の「地域公共交通確保維持改善事業費補助金（自動運転社会実装推進事業）」に採択され、実証開始から2年以内であること、得た知見を県内の他市町村に広げることに協力することが条件。タクシー会社は市町村の実証の運行事業者として関われる",
+   "steps": [
+    "国の自動運転社会実装推進事業に応募し採択を受ける（自動運転の場合）",
+    "岐阜県公共交通課に令和8年度の受付時期を問い合わせる",
+    "交付申請書と事業計画書・見積書を提出する",
+    "交付決定後に事業に着手する",
+    "完了後30日以内（または翌年度4月10日まで）に実績報告を出す"
+   ],
+   "url": "https://www.pref.gifu.lg.jp/page/61530.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "fukui-taxi-haisha-app-r8",
+   "name": "タクシー配車アプリ導入支援事業（令和8年度）",
+   "org": "福井県",
+   "level": "都道府県",
+   "pref": "福井県",
+   "city": "",
+   "who": "確認中（県の予算書では補助金として計上。補助先・対象者の詳細は未公表）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "配車DX"
+   ],
+   "amount": "確認中（令和8年度当初予算の事業費は1,217.2万円、寄附金を財源とする補助金。補助率・上限は確認中）",
+   "period": "確認中",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "確認中",
+   "use": "タクシー配車アプリの導入費用の支援。県の令和8年度当初予算に計上されているが、補助率・対象者・申請方法の公表ページは見つかっていない",
+   "steps": [
+    "福井県交通まちづくり課または福井県タクシー協会に制度の詳細を問い合わせる",
+    "対象となるアプリと導入台数を決める",
+    "案内に従って申請する"
+   ],
+   "url": "https://www.pref.fukui.lg.jp/doc/zaisei/fukuikenyosan/teisyutsugian_d/fil/r8_tousyoyosanan.pdf",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "ichinomiya-taxi-unkou-iji-shien-r8",
+   "name": "一宮市タクシー事業者運行維持支援事業（令和8年度）",
+   "org": "一宮市",
+   "level": "市町村",
+   "pref": "愛知県",
+   "city": "一宮市",
+   "who": "一宮市内に本社があるタクシー事業者（愛知県タクシー協会に所属。福祉輸送限定は除く）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "確認中（燃料価格の高騰分に相当する支援金。令和8年度の交付対象経費は720万円）",
+   "period": "確認中",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "燃料価格高騰による経営悪化を防ぎ、公共交通の縮小・撤退を防ぐための支援金。国の物価高騰対応重点支援地方創生臨時交付金を使った事業",
+   "steps": [
+    "一宮市地域交通課（0586-28-8955）に申請時期と1台あたりの金額を問い合わせる",
+    "愛知県タクシー協会の取りまとめがあるか確認する",
+    "案内に従って申請書を提出する"
+   ],
+   "url": "https://www.city.ichinomiya.aichi.jp/sougouseisaku/seisaku/1044355/1010163/1075375.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "mutsu-untenshu-kakuho-r8",
+   "name": "むつ市交通事業者運転手確保支援事業（令和8年度）",
+   "org": "むつ市",
+   "level": "市町村",
+   "pref": "青森県",
+   "city": "むつ市",
+   "who": "むつ市内に運行路線または営業区域があり、現に運行・営業している交通事業者（タクシー事業者を含む）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "二種免許取得支援：対象経費の2分の1以内（上限額の記載なし）。運転手採用活動推進（令和8年度新設）：対象経費の2分の1以内または30万円のいずれか低い額。消費税相当額は対象外",
+   "period": "補助対象期間は令和8年4月1日〜令和9年2月28日（この期間に支出した経費が対象）。申請の受付期限は確認中",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "従業員の第二種運転免許の取得費用（入学金・教習料・検定料・合宿免許費用・交通費など）と、求人誌・求人サイトへの掲載費用に使える。国・県などの補助金と合わせて経費を超えないことが条件",
+   "steps": [
+    "むつ市の制度ページで交付要綱と様式を確認する",
+    "むつ市政策推進部交通政策課（0175-22-1111 内線2351〜2352）に申請時期と書類を確認する",
+    "従業員の二種免許取得や求人掲載を行い、領収書などを保管する",
+    "交付申請書と必要書類を市に提出する"
+   ],
+   "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/driver_kakuho.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "tokyo-inbound-taiouryoku-r8",
+   "name": "インバウンド対応力強化支援事業（令和8年度）",
+   "org": "東京都・公益財団法人東京観光財団",
+   "level": "都道府県",
+   "pref": "東京都",
+   "city": "",
+   "who": "都内の観光関連事業者（都内の観光タクシー事業者を含む）、中小企業団体・観光関連事業者グループ",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "キャッシュレス",
+    "配車DX",
+    "経営支援"
+   ],
+   "amount": "補助対象経費の2分の1以内（多言語対応は3分の2以内）。観光タクシー事業者は1営業所あたり上限300万円。団体・グループは上限1,000万円",
+   "period": "令和8年4月1日〜令和9年3月31日（郵送は当日消印有効、Jグランツは17時締切）。予算額に達した時点で終了",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "直接使える",
+   "use": "外国人旅行者向けの多言語対応、キャッシュレス機器（クレジットカード・電子マネー・多通貨決済など）の導入、インバウンド対応の人材育成などに使える。車両に設置する表示機器は別の要綱で実施",
+   "steps": [
+    "東京観光財団の事業ページで申請の手引きと対象経費を確認する",
+    "自社が「観光タクシー事業者」に当たるかを財団に確認する",
+    "導入する機器の見積書をそろえ、交付決定前に発注しない",
+    "郵送またはJグランツで申請する"
+   ],
+   "url": "https://www.tcvb.or.jp/jp/project/infra/welcome-foreigner/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "tokyo-ryokou-ukeire-jinzai-r8",
+   "name": "観光関連事業者による旅行者受入対応力強化支援事業（令和8年度・人材確保／定着・育成）",
+   "org": "東京都・公益財団法人東京観光財団",
+   "level": "都道府県",
+   "pref": "東京都",
+   "city": "",
+   "who": "都内の観光関連事業者。タクシーは東京観光タクシー認定ドライバー等の資格を持つ社員が常駐する観光タクシー事業者で、中小企業に限る",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "中小企業は補助対象経費の3分の2以内（外国人材・DX人材の取組は4分の3以内）。1事業者あたり上限300万円（コンサルティング経費は上限100万円、求人広告掲載経費は上限50万円）。令和6〜8年度の交付額の合計にも上限あり",
+   "period": "令和8年4月1日〜令和9年3月31日（郵送は当日消印有効、jGrantsは17時締切）。予算額に達した時点で終了",
+   "status": "受付中",
+   "deadline": "2027-03-31",
+   "useKind": "直接使える",
+   "use": "転職エージェントなどの仲介手数料、求人広告掲載料、転職イベント出展費用、研修・教育費用（DX等の資格取得、マニュアル・動画作成）、職場環境改善のコンサルティング費用に使える",
+   "steps": [
+    "東京観光財団の事業ページで要件と申請書類を確認する",
+    "東京観光タクシー認定ドライバー等の資格を持つ社員が常駐しているかを確認する",
+    "実施する人材確保・育成の取組と見積書をそろえる",
+    "郵送またはjGrantsで申請する"
+   ],
+   "url": "https://www.tcvb.or.jp/jp/project/infra/jinzai",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "chiba-city-shikaku-shutoku-r8",
+   "name": "千葉市資格取得支援補助金（令和8年度）",
+   "org": "千葉市",
+   "level": "市町村",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "who": "千葉市内に本店・事業所がある運送事業者（一般乗用旅客自動車運送事業＝タクシーを含む）に正社員として雇用された個人、または資格を取った正社員を雇う事業者。普通二種免許は個人申請のみ、運行管理者は事業者申請のみ",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "資格取得費用の2分の1（1,000円未満切り捨て）、資格1件につき上限15万円。1事業者につき年度50万円まで",
+   "period": "令和8年度分を受付中。個人は資格取得日から1年以内、事業者は資格取得日から6か月以内に申請。令和8年11月20日時点で予算は残りごくわずか",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "普通二種免許（入社した運転者本人が申請）や運行管理者（会社が申請）の取得にかかる教習費・受験料・交付手数料などに使える。他の公的補助を受けた分は除く",
+   "steps": [
+    "千葉市の制度ページで補助対象資格と要綱を確認する",
+    "予算の残りを千葉市雇用推進課（043-245-5278）に電話で確認する",
+    "資格取得後、個人は様式第1号、事業者は様式第1号の2を用意する",
+    "必要書類を添えて千葉市雇用推進課へ郵送する"
+   ],
+   "url": "https://www.city.chiba.jp/keizainosei/keizai/koyosuishin/shikaku_syutoku_shien.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kitakyushu-cost-joshou-shienkin-r8",
+   "name": "北九州市中小企業コスト上昇対策支援金",
+   "org": "北九州市",
+   "level": "市町村",
+   "pref": "福岡県",
+   "city": "北九州市",
+   "who": "北九州市内に事業所（本社・支店・営業所など）がある中小企業・個人事業主で、今後も事業を続ける人。業種の制限はないため、タクシー会社も対象になる",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "1事業者あたり10万円（定額・1回限り）",
+   "period": "令和8年11月27日〜令和9年1月29日（予算に達し次第終了）",
+   "status": "受付中",
+   "deadline": "2027-01-29",
+   "useKind": "直接使える",
+   "use": "燃料費・電気料金・ガス料金・原材料費・物流費などの値上がりで影響を受けた会社への支援金。令和8年3月以降から申請月の前月までのどれか1か月の売上高または粗利が、前年同月より20%以上減っていることが条件。使い道の決まりはない。社会福祉施設等物価高騰対策支援金を受けた事業者は対象外",
+   "steps": [
+    "令和8年3月以降で、売上高または粗利が前年同月より20%以上減った月があるかを帳簿で確かめる",
+    "特設ページ（ https://kitakyushu-cost-taisaku-shien.q-shinsei.jp/ ）で必要書類を確かめる",
+    "オンライン（スマートフォン・パソコン）または郵送で申請する（令和9年1月29日まで）",
+    "審査のあと、指定口座に10万円が振り込まれる"
+   ],
+   "url": "https://www.city.kitakyushu.lg.jp/contents/107_00018.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "koga-nishu-menkyo-shien",
+   "name": "古賀市第二種運転免許取得支援事業補助金",
+   "org": "古賀市",
+   "level": "市町村",
+   "pref": "福岡県",
+   "city": "古賀市",
+   "who": "一般社団法人福岡市タクシー協会に加盟し、古賀市内に本社または営業所があるタクシー事業者（路線バス事業者も対象）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "補助対象経費の2分の1（1,000円未満切り捨て）。上限は大型第二種免許20万円、中型第二種免許15万円、普通第二種免許10万円。国などの補助を受ける場合はその額を差し引く",
+   "period": "要綱は令和7年9月17日施行、令和10年3月31日まで有効。その年度の4月1日〜翌年3月31日に取得した免許が対象。申請の締め切りは確認中",
+   "status": "受付時期を確認中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "古賀市に住民登録している従業員の第二種免許取得費用を会社が負担した場合に、その一部を補助する。免許を取った従業員を運転手として1か月を超えて雇っていることが条件",
+   "steps": [
+    "古賀市に住民登録している従業員が第二種免許を取得し、会社が費用を負担する",
+    "取得した従業員を運転手として1か月を超えて雇用する",
+    "古賀市の担当課に申請の時期と書類を確かめる",
+    "交付申請書と領収書などを提出する"
+   ],
+   "url": "https://www.city.koga.fukuoka.jp/cityhall/reiki/reiki_honbun/q025RG00001622.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "meti-cev-juden-infra-r7h",
+   "name": "令和7年度補正予算「クリーンエネルギー自動車の普及促進に向けた充電・充てん設備等導入促進補助金」（充電設備）",
+   "org": "経済産業省（窓口：一般社団法人次世代自動車振興センター）",
+   "level": "国",
+   "pref": "全国",
+   "city": "",
+   "who": "充電設備を設置する法人・地方公共団体など（設置場所の土地を使う権利があること）",
+   "roles": [
+    "タクシー会社",
+    "自治体"
+   ],
+   "fields": [
+    "EV・充電"
+   ],
+   "amount": "事務所・工場等の基礎充電：充電設備の購入費は定額（1/1以内）または1/2以内、設置工事費は定額（1/1以内）。上限額は機器・工事ごとに決められている（細かい上限は確認中）",
+   "period": "第1期は2026年5月29日〜6月15日13時、第2期は2026年7月24日〜8月17日13時で終了（先着ではなく期間内の申請から選ぶ方式）。令和8年度第2次補正予算案（2026年12月25日閣議決定）には入っておらず、次回は確認中",
+   "status": "終了（次回の参考）",
+   "deadline": "2026-08-17",
+   "useKind": "直接使える",
+   "use": "タクシー会社が営業所や車庫に、社用車（EVタクシー）向けの急速・普通充電器を付けるとき、機器と工事の費用を補助してもらえる。自治体は公共施設や、3者以上で共同利用する充電拠点に使える。EVタクシー導入の補助（環境省の商用車等の電動化促進事業）と組み合わせて準備できる。",
+   "steps": [
+    "次世代自動車振興センターのホームページで次回の募集と「申請の前提条件」を確認する",
+    "設置する場所と充電器の機種（補助対象の型式一覧にあるもの）を決め、工事の見積もりをとる",
+    "受付期間内にセンターのオンライン申請システムで交付申請する",
+    "交付決定のあとに発注・工事をして、実績報告を出す"
+   ],
+   "url": "https://www.meti.go.jp/policy/mono_info_service/mono/automobile/cev/r7hosei_juden.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "naruto-unso-jigyo-keizoku-kinkyu-shienkin-r8",
+   "name": "鳴門市 運送事業者事業継続緊急支援金（令和8年度）",
+   "org": "鳴門市（産業振興部 商工政策課）",
+   "level": "市町村",
+   "pref": "徳島県",
+   "city": "鳴門市",
+   "who": "鳴門市内に本社または営業所があり、申請時点でタクシー事業（福祉輸送限定の介護タクシーを含む）・運転代行業・貨物運送業を営み、申請後も事業を続ける事業者",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "タクシー事業・自動車運転代行業は対象車両1台あたり5万円（対象は最大6台）。1事業者あたり上限30万円",
+   "period": "令和8年7月3日から令和8年12月28日（月）まで",
+   "status": "受付中",
+   "deadline": "2026-12-28",
+   "useKind": "直接使える",
+   "use": "原油価格の高騰や燃料調達の影響を受ける市内運送事業者の事業継続を支える給付金。申請時点で保有し、実際に事業に使っている車両が対象。使い道の制限はない",
+   "steps": [
+    "給付申請書兼請求書（様式第1号）と対象車両一覧表（様式第2号）を市のページから入手する",
+    "事業許可書の写しと、対象車両の自動車検査証記録事項の写しをそろえる",
+    "12月28日までに商工政策課へ持参・メール・郵送のいずれかで提出する",
+    "書面審査のあと、給付決定の通知を受けて支援金が振り込まれる"
+   ],
+   "url": "https://www.city.naruto.lg.jp/news/2026062300016",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kami-ryokaku-unso-bukka-rinji-shienkin-r8",
+   "name": "香美市旅客運送事業者物価高騰対策臨時支援金",
+   "org": "香美市（地域創生課 地域支援係）",
+   "level": "市町村",
+   "pref": "高知県",
+   "city": "香美市",
+   "who": "香美市に本店・事業所がある法人、または市内に住む個人事業者で、2026年10月1日時点でタクシー事業（福祉輸送限定を含む）または貸切バス事業を営み、2027年3月31日以降も続ける見込みの事業者",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "経営支援"
+   ],
+   "amount": "タクシー車両1台あたり10万円（貸切バスは1台20万円）。台数は2026年10月1日時点で四国運輸局・高知運輸支局に届け出ている台数",
+   "period": "2026年11月16日から2027年1月31日（日）まで。市は1月29日（金）までの申請を呼びかけている",
+   "status": "受付中",
+   "deadline": "2027-01-31",
+   "useKind": "直接使える",
+   "use": "燃料費などの物価高騰で負担が増えた旅客運送事業者の経営を支える臨時の給付金。使い道の制限はない",
+   "steps": [
+    "市のページで給付要綱を確認する",
+    "給付申請書兼請求書（様式第1号）に記入・押印する",
+    "香美市地域創生課 地域支援係へ提出する（できれば1月29日までに）",
+    "審査のあと支援金が振り込まれる"
+   ],
+   "url": "https://www.city.kami.lg.jp/soshiki/11/pto-temporarysubsidy.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "hiroshima-untenshi-kakuho-shien-r8",
+   "name": "広島県 運転士確保支援補助金（令和8年度）",
+   "org": "広島県（窓口：一般社団法人広島県タクシー協会 内「広島県持続可能な公共交通実現支援補助金事務局」）",
+   "level": "都道府県",
+   "pref": "広島県",
+   "city": "",
+   "who": "県内の中山間地域に本社を置く乗用（タクシー）事業者と乗合事業者（事務局ページの表記は「中山地域」。詳しい要件は交付要綱・公募要領で確認）",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "確認中（事務局ページの公募要領PDFに記載とされ、本文には書かれていない）",
+   "period": "補助事業の対象期間は令和8年4月1日から令和9年1月31日。申請書兼実績報告の提出は令和8年6月1日から令和9年2月5日（金）午後5時必着。要望調査の提出期限は令和8年6月30日だった",
+   "status": "受付中",
+   "deadline": "2027-02-05",
+   "useKind": "直接使える",
+   "use": "乗務員不足で経営が厳しい中山間地域のタクシー・バス事業者が行う運転者の採用の取り組みを支える補助。要望調査（6月30日締切）を出していない場合の扱いは事務局に確認が必要",
+   "steps": [
+    "広島県タクシー協会のページから公募要領・交付要綱・申請兼実績報告書を入手する",
+    "対象地域・対象経費・要望調査の扱いを事務局（電話 082-233-9155）に確認する",
+    "令和9年1月31日までに採用の取り組みを終える",
+    "令和9年2月5日午後5時までに申請書兼実績報告を事務局へ提出する"
+   ],
+   "url": "https://www.taxikyokai-hiroshimaken.jp/post/subsidy-2",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "shimane-challenge-shien-r8",
+   "name": "島根県 交通事業者のチャレンジ支援事業費補助金（令和8年度）",
+   "org": "島根県（申請窓口：一般社団法人島根県旅客自動車協会）",
+   "level": "都道府県",
+   "pref": "島根県",
+   "city": "",
+   "who": "県が開く採用力向上セミナーに参加した、県内に本社または営業所がある乗合バス・貸切バス・タクシー事業者。タクシーは市町村の交通空白地有償運送の運行を受託している事業者に限る",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "人材"
+   ],
+   "amount": "補助率1/2、上限75万円（対象事業費の上限150万円、消費税相当額は除く）",
+   "period": "随時受付中（令和8年4月1日以降に行う事業が対象）。事業を始める前に申請する",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "セミナーで学んだ採用のやり方を実践する費用。例：採用広告の掲載料、ホームページの改修費、オンライン面接の環境づくり、採用メッセージの制作委託、採用コンサルティングの委託。なお令和8年度のセミナーはすでに終了しており、参加済みの事業者が対象",
+   "steps": [
+    "県のページで要件（セミナー参加・交通空白地有償運送の受託）を満たすか確認する",
+    "見積書など金額が分かる書類をそろえる",
+    "事業を始める前に交付申請書・事業計画書（様式1）を島根県旅客自動車協会へ提出する",
+    "交付決定のあと事業を行い、実績を報告して補助金を受け取る"
+   ],
+   "url": "https://www.pref.shimane.lg.jp/admin/region/access/bus/challenge.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "kurashiki-gaikokujin-omotenashi-r8",
+   "name": "倉敷市外国人観光客おもてなし促進事業補助金（令和8年度）",
+   "org": "倉敷市（文化産業局 文化観光部 観光課）",
+   "level": "市町村",
+   "pref": "岡山県",
+   "city": "倉敷市",
+   "who": "市内の飲食店・宿泊施設・土産店・文化観光施設など、または市内の鉄道・バス・タクシー事業者",
+   "roles": [
+    "タクシー会社"
+   ],
+   "fields": [
+    "キャッシュレス",
+    "配車DX"
+   ],
+   "amount": "対象経費の1/2以内、上限20万円（消費税は対象外）。同じ年度に1事業者1回まで",
+   "period": "令和8年4月1日から受付。終了日の記載はなく、先着順で、交付決定額が市の予算に達した時点で受付終了",
+   "status": "受付中",
+   "deadline": "",
+   "useKind": "直接使える",
+   "use": "外国人観光客向けの受け入れ環境づくり。タクシー会社は、クレジット・電子決済などキャッシュレス決済の整備や、スマートフォンアプリによる配車サービスの導入、多言語翻訳機器の導入などに使える",
+   "steps": [
+    "市のページで対象事業と必要書類を確認する",
+    "見積書をそろえ、事業を始める前に交付申請書を観光課へ提出する",
+    "交付決定のあと、機器の導入などを行う",
+    "実績報告を出し、補助金を受け取る"
+   ],
+   "url": "https://www.city.kurashiki.okayama.jp/culture/tourism/1005076/1014745/1005081.html",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "tottori-ud-taxi-rikatsuyo-fukushi-r8",
+   "name": "鳥取県ＵＤタクシー利活用モデル事業（福祉分野）支援補助金",
+   "org": "鳥取県（福祉保健部 障がい福祉課 社会参加推進室）",
+   "level": "都道府県",
+   "pref": "鳥取県",
+   "city": "",
+   "who": "一定以上の動員が見込まれるイベントに、障がいのある子ども・大人をUDタクシーで送迎する事業を行うイベント主催者と市町村",
+   "roles": [
+    "自治体"
+   ],
+   "fields": [
+    "バリアフリー"
+   ],
+   "amount": "対象経費の1/2以内、上限5万円",
+   "period": "申請期限は令和9年2月19日（金）",
+   "status": "受付中",
+   "deadline": "2027-02-19",
+   "useKind": "直接使える",
+   "use": "市町村やイベント主催者が、障がい者の送迎のためにUDタクシーを使う費用（委託費、使用料・賃借料、負担金、補助金）。委託費は県内事業者への発注に限る。タクシー会社にとってはUDタクシーの貸切需要につながる",
+   "steps": [
+    "県のページで交付要綱と様式を入手する",
+    "イベントの送迎計画と、タクシー会社への委託などの見積もりをまとめる",
+    "令和9年2月19日までに障がい福祉課へ交付申請する",
+    "事業を行い、実績を報告して補助金を受け取る"
+   ],
+   "url": "https://www.pref.tottori.lg.jp/280201.htm",
+   "checked": "2026-12-27"
   }
  ]
 }
